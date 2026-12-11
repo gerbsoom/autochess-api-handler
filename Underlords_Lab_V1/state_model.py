@@ -1,6 +1,10 @@
 """Small, JSON-friendly state model; GSI coordinates are preserved."""
 import csv
+import json
 from pathlib import Path
+from card_stack import CardStackStore
+from import_catalog import CATALOG_PATH
+from starter import START_MAX_SEQUENCE, StarterStore
 from underlords_gsi_debug import Debugger
 
 ROOT = Path(__file__).resolve().parent
@@ -20,6 +24,9 @@ class Catalog:
                     "id":ident, "name":name, "tier":int(cost) if cost.isdigit() else None,
                     "status":row["Namensstatus"], "keywords":row.get("Keyword-Kombinationen","")
                 }
+        static = json.loads(CATALOG_PATH.read_bytes())
+        self.heroes = {int(ident): row for ident, row in static["units"].items() if row["kind"] == "hero"}
+        self.keywords = {int(ident): row for ident, row in static["keywords"].items()}
     def get(self, kind, ident):
         return self.rows.get(kind, {}).get(ident, {"id":ident,"name":f"#{ident}","tier":None,"status":"unbekannt"})
 
@@ -70,11 +77,39 @@ class LiveState:
     def __init__(self,catalog,account_id):
         self.catalog=catalog;self.account_id=account_id;self.debugger=Debugger()
         self.revision=0;self.current=snapshot(catalog,mode="live",revision=0)
+        self.stack = CardStackStore(catalog.heroes)
+        self.starter = StarterStore(catalog.heroes, catalog.keywords)
+        self.stack_public = None
+
+    def card_stack(self):
+        if self.stack_public is None:
+            return CardStackStore(self.catalog.heroes).dto()
+        return self.stack.dto(self.stack_public)
+
+    def starter_state(self):
+        if self.stack_public is None:
+            return StarterStore(self.catalog.heroes, self.catalog.keywords).dto()
+        return self.starter.dto(closed=self.stack_public["sequence_number"] > START_MAX_SEQUENCE)
+
     def accept(self,packet,at):
         meta=self.debugger.on_packet(packet,at,quiet=True)
-        if meta["session_id"] is None: return meta
+        session_id = meta["session_id"]
+        if session_id is None:
+            self.stack_public = None
+            return meta
+        if self.stack.match_id != session_id:
+            self.stack = CardStackStore(self.catalog.heroes, session_id)
+            self.starter = StarterStore(self.catalog.heroes, self.catalog.keywords, session_id)
+        for private_state in self.debugger.new_private:
+            self.stack.observe(private_state, at)
+            self.starter.observe_private(private_state, at)
+        for public_state in self.debugger.new_public:
+            if public_state.get("account_id") == self.account_id:
+                self.starter.observe_public(public_state, at)
+                self.stack.observe_public(public_state)
         pub=self.debugger.previous.get("public")
         priv=self.debugger.previous.get("private")
+        self.stack_public = pub if pub and pub.get("account_id") == self.account_id else None
         if not pub or pub.get("account_id")!=self.account_id:
             # Do not expose a different slot/account even when packets are ambiguous.
             if self.current.get("player") is not None:

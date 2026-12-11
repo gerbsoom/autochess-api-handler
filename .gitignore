@@ -350,6 +350,7 @@ paket-files/
 /Underlords_Lab_V1/data/stats.sqlite
 /Underlords_Lab_V1/data/stats.sqlite-shm
 /Underlords_Lab_V1/data/stats.sqlite-wal
+/Underlords_Lab_V1/data/*.jsonl
 
 # Cake - Uncomment if you are using it
 #tools/**

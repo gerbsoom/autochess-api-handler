@@ -137,6 +137,8 @@ class Debugger:
         return {"kind": "session_start", "reason": reason, "slot": slot}
 
     def on_packet(self, packet, received_at=None, quiet=False):
+        self.new_public = []
+        self.new_private = []
         self.packet_index += 1
         data = entries(packet)
         public = [d["public_player_state"] for d in data if "public_player_state" in d]
@@ -188,7 +190,9 @@ class Debugger:
                 self.history[kind][q] = s
                 new[kind].append(s)
 
-        for s in new["private"]:
+        self.new_public = new["public"]
+        self.new_private = new["private"]
+        for s in self.new_private:
             reward = s.get("oldest_unclaimed_reward") or {}
             choices = [c["item_id"] for c in reward.get("choices", [])
                        if isinstance(c, dict) and c.get("available", True) and c.get("item_id", 0) > 0]

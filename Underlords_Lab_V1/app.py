@@ -37,16 +37,22 @@ class Application:
             if path=="/api/v1/rounds":
                 if not self.replay:return response(409,{"error":"Nur im Replay-Modus"})
                 return response(200,self.replay.rounds(query.get("match","")))
-            if path=="/api/v1/state":
+            projection = {"/api/v2/card-stack": "card_stack", "/api/v2/starter": "starter"}.get(path)
+            if path == "/api/v1/state" or projection:
                 if self.capture:
-                    return response(200,self.capture.live.current)
-                mid=query.get("match")
-                if not mid:
-                    matches=self.replay.matches()
-                    if not matches:return response(200,{"mode":"replay","player":None,"revision":0,"note":"Keine Partien gefunden"})
-                    mid=matches[0]["id"]
-                r=query.get("round")
-                return response(200,self.replay.state(mid,int(r) if r else None))
+                    state = {**self.capture.live.current, "card_stack": self.capture.live.card_stack(),
+                             "capture_health": self.capture.health(), "starter": self.capture.live.starter_state()}
+                else:
+                    mid=query.get("match")
+                    if not mid:
+                        matches=self.replay.matches()
+                        if not matches:
+                            if projection:return response(404,{"error":"Keine Partien gefunden"})
+                            return response(200,{"mode":"replay","player":None,"revision":0,"note":"Keine Partien gefunden"})
+                        mid=matches[0]["id"]
+                    r=query.get("round")
+                    state = self.replay.state(mid,int(r) if r else None)
+                return response(200, state[projection] if projection else state)
             return response(404,{"error":"Endpunkt nicht gefunden"})
         except KeyError as e:return response(404,{"error":str(e)})
         except ValueError as e:return response(400,{"error":str(e)})

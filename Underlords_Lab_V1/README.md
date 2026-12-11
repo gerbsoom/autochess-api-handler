@@ -68,6 +68,60 @@ python import_catalog.py --source-dir data/catalog-source --import-date 2026-12-
 
 Für den Offline-Import erwartet `--source-dir` die fünf Quelldateien unter ihren Dateinamen. Beide Wege prüfen SHA-256 und ersetzen die Katalogdatei erst nach erfolgreichem Import. Das eingebettete Manifest dokumentiert Importdatum, Quell-Commits, Dateihashes und Lizenzhinweise. Die Rohquellen liegen außerhalb der Versionsverwaltung. Das Community-Projekt nennt MIT im README, der SteamTracking-Bestand archiviert Valve-Spieldateien. [Community-Quelle](https://github.com/Johannes-T-E/dota-underlords_game-state-interface) · [SteamTracking](https://github.com/SteamTracking/GameTracking-Underlords)
 
+## Karten-Stack und GSI-Messung
+
+Der eigene Shop zeigt fünf Slots in GSI-Reihenfolge. Der Karten-Stack zählt jede beobachtete Kombination aus Shop-Generation und Slot einmal pro Match. Zwei gleiche Karten in zwei Slots zählen doppelt. Wiederholte Pakete und verschwindende Karten zählen nicht erneut. Die Sichtungen geben an, wie oft eine Karte im eigenen Shop beobachtet wurde. GSI kann Generationen oder bereits gekaufte Karten verpassen. Eigene Einheiten sind beobachtete Instanzen auf Board und Bank.
+
+Die Liste zeigt seit der letzten Sichtung nur tatsächlich beobachtete spätere Shop-Generationen. Unbeobachtete IDs zwischen der ersten und letzten belegten Generation sind separat angegeben. Der höchste eigene Sternrang dient als Bestandsinformation. In den fünf Partien der lokalen SQLite-Datei enthielten acht sequenzgleiche Shop- und Board-Snapshots einen angebotenen Helden, der bereits mit drei Sternen im eigenen Bestand vorkam. Darum wird ein sichtbares Angebot auch bei erreichtem Sternrang gezeigt.
+
+Leere Shop-Slots werden als leer angezeigt. Die Mitschnitte verwenden dafür `unit_id: -1`. Ein **abgeleiteter Kauf** erscheint zusätzlich zur Sichtungszahl, wenn direkt aufeinanderfolgende eigene Shop- und Board-Snapshots derselben Generation einen geleerten Slot, den passenden Goldabzug und einen passenden Bestandszuwachs zeigen. Bei einer Zusammenführung muss auch die Kaufvorschau zum beobachteten neuen Sternrang passen. Sequenzlücken und widersprüchliche Slots sind von der Kaufableitung ausgeschlossen. `GET /api/v2/card-stack` enthält unter `purchase_events` Shop-Generation, Sequenz, Slot, Helden-ID, Kosten und gegebenenfalls den erreichten Sternrang.
+
+Live ist die Verfügbarkeit im eigenen Shop direkt beobachtbar. Den globalen Restpool liefert GSI nicht. Im Replay gibt es ein bedingtes Knockout-Modell mit 30/20/18/12/10 Kopien pro Tier und nominell 1/2/4 pro Sternstufe. Es verwendet pro Lobby-Slot das letzte öffentliche Board bis zum gewählten Replay-Snapshot. Aktive Boards müssen an derselben Sequenz oder maximal 15 Sekunden davor beobachtet worden sein. Ausscheiden wird erst ab einem entsprechenden Snapshot berücksichtigt. Bei Abdeckungslücken bleibt der Modellrest offen. Starterkarten, temporäre Sternstufen und Shop-Reservierungen sind im Modell nicht kalibriert. „0 im Replay-Modell“ ist daher ein Hinweis unter diesen Annahmen. Ein sichtbares eigenes Angebot hat Vorrang. [Valve-Patchnotizen zum Pool](https://store.steampowered.com/news/posts/?appids=1046930&enddate=1595536087) · [Knockout-Zusammenführungen](https://dotaunderlords.fandom.com/wiki/Knockout)
+
+Die separate **Modell-Obergrenze** ist auch bei Teilabdeckung verfügbar. Pro sichtbarer Einheit wird der Verkaufswert durch den Katalog-Kaufpreis geteilt und aufgerundet. Unter der Annahme, dass der Verkaufswert die gezahlte Summe nicht übersteigt, ergibt das eine Mindestzahl bezahlter Kopien. Die Obergrenze zieht sie von der angenommenen Poolkapazität ab und setzt voraus, dass die bezahlten Kopien aus diesem Pool stammen. Gratis-Starter mit Verkaufswert 0 liefern keine bezahlten Kopien. Es zählen nur aktive, sequenzgleiche Boards. Live verwendet die App dafür ausschließlich den eigenen, zum Shop synchronen Bestand. Im Replay zeigt die App die Anzahl der einbezogenen Boards. Bei einem Konflikt mit einer sichtbaren Karte bleibt die Obergrenze offen. [Valve-Patchnotizen zum Verkaufswert der Starter](https://store.steampowered.com/news/posts/?appids=1046930&enddate=1575321550)
+
+Die Live-UI fragt alle 250 ms ab. Sie zeigt das Alter des privaten Shop-Snapshots, den letzten GSI-Paketabstand, die Verarbeitungszeit des letzten gültigen Pakets inklusive Logs und optionaler SQLite-Schreibvorgänge sowie die Abrufzeit der Browser-API. `/api/v1/health` enthält zusätzlich die Zeit bis zur letzten Aktualisierung des Shop-Modells. Ein Spielzeitpunkt für die einzelne Shopaktion liegt im Mitschnitt nicht vor.
+
+```powershell
+python measure_gsi.py data/underlords_raw.jsonl --account-id 84741301
+```
+
+Der Befehl trennt Abstände zwischen allen Paketen von Abständen zwischen Paketen, die erstmals eine eigene Shop-Generation mit Karten enthalten. Mehrere erstmals beobachtete Generationen in demselben Paket werden gesondert ausgewiesen. Lücken sind fehlende IDs innerhalb der beobachteten Spanne. Zwischen den neuen Kartenreihen liegen auch Kampf- und Denkpausen.
+
+Im vorhandenen Mitschnitt liegen die 184 Paketabstände im Median bei 3.044 ms und P95 bei 16.386 ms. Die 39 beobachteten Shop-Generationen kamen in 38 Paketen an. Ein Paket enthielt zwei neue Generationen. Der Median zwischen Paketen mit neuen Kartenreihen liegt bei 8.453 ms. Die lokal vorgefundene Konfiguration setzt `buffer` auf 0,1 s, `throttle` auf 0,5 s und `heartbeat` auf 2,5 s. Das Raw-Log selbst enthält diese Einstellungen nicht.
+
+Beim erneuten Verarbeiten der 185 Paketkörper auf diesem PC lag die Serverzeit über je zwei Durchläufe ohne SQLite bei 7,1 ms im Median und 14,3 ms P95. Mit frischer SQLite-Datei waren es 16,3 ms im Median und 35,8 ms P95. Die Zeitwerte beginnen beim Eintritt in den Collector und schließen das Warten auf GSI sowie den Browserabruf aus.
+
+Für einen Vergleich getrennte Raw-Logs pro GSI-Konfiguration aufnehmen und in beiden Läufen dieselbe Serie manueller Rerolls im Freistil verwenden. Die gespiegelte Valve-Beispielkonfiguration dokumentiert `buffer`, `throttle` und `heartbeat` sowie den Empfangsendpunkt. [GSI-Beispielkonfiguration](https://github.com/SteamTracking/GameTracking-Underlords/blob/master/game/dac/pak01_dir/cfg/gamestate_integration/gamestate_integration_sample.cfg)
+
+### Reroll bis Anzeige messen
+
+Für einen Durchlauf einen eigenen Raw-Mitschnitt mit genau einer Partie verwenden. Pro Lauf neue Dateinamen wählen, da der Collector an vorhandene Dateien anhängt.
+
+```powershell
+python app.py --live --account-id 84741301 --raw-log data/reroll_raw.jsonl --log data/reroll_gsi.jsonl
+```
+
+Das Dashboard unter `http://127.0.0.1:8765/?timing=1` zeigt eine UTC-Uhr. Spiel, Uhr und Dashboard gemeinsam aufnehmen. Die Zeit des manuellen Reroll-Klicks und optional die Zeit der ersten Anzeige im Browser aus der Aufnahme markieren. Die Browser-Zeile unter dem Shop zeigt die neue Generation zum Zuordnen. Die Aktions- und Anzeigemarken als ISO-Zeit mit Zeitzone in eine CSV eintragen. Das folgende Beispiel enthält illustrative Marken.
+
+```csv
+generation,action_at,visible_at
+12,2026-12-11T20:01:02.100+01:00,2026-12-11T20:01:02.850+01:00
+13,2026-12-11T20:01:05.200+01:00,
+```
+
+```powershell
+python measure_gsi.py data/reroll_raw.jsonl --account-id 84741301 --markers data/reroll_markers.csv
+```
+
+Der Befehl ordnet jeder Marke das erste GSI-Paket mit Karten der betreffenden Generation zu. Mit `visible_at` gibt er zusätzlich GSI bis Anzeige und Klick bis Anzeige aus. Fehlende Generationen oder widersprüchliche Zeitstempel stehen separat in der Ausgabe. Bei Video-Marken begrenzt die Bildrate die Genauigkeit.
+
+## Startauswahl
+
+Live öffnet sich die eigene Startauswahl beim ersten gültigen Angebot. Im Replay ist sie im Abschnitt **Startauswahl** abrufbar. Die Wellen bleiben im Dropdown verfügbar. Nach einem Reroll ohne gültiges Folgeangebot wartet die Anzeige auf das neue Angebot. Die Anker beider Wellen werden aus dem GSI-Mitschnitt übernommen. Ein eindeutig passendes Ankerpaar verbindet das beobachtete Fünferteam mit einer Option. Die Anzeige kennzeichnet diese Zuordnung als abgeleitet.
+
+Der Ergebnisraum verwendet die 43 statischen Helden mit Goldkosten 1–3. Für zwei verschiedene Anker ergibt das 14.190 Fünferteams mit erlaubten Wiederholungen und 10.660 ohne Wiederholungen. Beide Varianten sind hypothetisch und verzichten auf Allianzfilter. Die tatsächlichen Starterregeln und die Ziehungswahrscheinlichkeiten sind aus dem Mitschnitt nicht bestimmbar. Die API enthält zusätzlich mögliche Ergänzungen und bis zu drei Beispiele je Variante.
+
 ## HTTP-API
 
 | Methode | Pfad | Inhalt |
@@ -77,11 +131,13 @@ Für den Offline-Import erwartet `--source-dir` die fünf Quelldateien unter ihr
 | GET | /api/v1/state | Eigenes Board, Bank, Items, Allianzen, Shop, Spieler-Metriken |
 | GET | /api/v1/catalog | ID-Katalog nach Typ |
 | GET | /api/v2/catalog | Offline-Katalog mit Einheiten, Itemvarianten, Allianzen und Quellenmanifest |
+| GET | /api/v2/card-stack | Shop-Slots, beobachtete Sichtungen, eigene Einheiten und Replay-Poolmodell. Im Replay optional `match` und `round` |
+| GET | /api/v2/starter | Eigene Startangebote und Reroll-Historie, beobachtetes Fünferteam und hypothetische Kandidatenräume. Im Replay optional `match` und `round` |
 | GET | /api/v1/matches | Eigene aufgezeichnete Partien (Replay) |
 | GET | /api/v1/rounds?match=ID | Beobachtete Rundenergebnisse (Replay) |
 | GET | /api/v1/state?match=ID&round=8 | Snapshot vor Ergebniswechsel Runde 8 (Replay) |
 
-State-Revision und GSI-Sequenz sind getrennt. Shop wird nur gezeigt, wenn private und öffentliche Sequenz zusammenpassen. Ursprüngliche Koordinaten bleiben erhalten; eigene Seite y=0…3, Bank y=-1. Unbekannte IDs werden als Nummern angezeigt. Live-UI pollt einmal pro Sekunde. Es werden keine Shop-Aktionen automatisiert.
+State-Revision und GSI-Sequenz sind getrennt. Der Karten-Stack kennzeichnet im Live-Modus abweichende Shop- und Board-Sequenzen. Im Replay erscheint der Shop des gewählten Snapshots bei passender Private-Sequenz. Ursprüngliche Koordinaten bleiben erhalten; eigene Seite y=0…3, Bank y=-1. Unbekannte IDs werden als Nummern angezeigt.
 
 ## Tests
 
@@ -89,6 +145,6 @@ State-Revision und GSI-Sequenz sind getrennt. Shop wird nur gezeigt, wenn privat
 python -m unittest discover -s tests -v
 ```
 
-Im Entwicklungssystem geprüft: 3 automatisierte Tests, HTTP-Replay über stdlib, 190 echte GSI-Pakete über den Capture-Service mit aktiviertem V3-SQLite-Collector (0 Fehler), Python- und JS-Syntax. Flask und ein lauffähiger Chromium waren dort nicht verfügbar; Flask-Transport und tatsächliche Browserdarstellung sind deshalb noch auf dem Ziel-PC zu prüfen.
+Die Tests decken unter anderem Raw-Logging, REST, Replay und den Karten-Stack ab. Die Shop-Tests prüfen wiederholte oder verspätete Snapshots, doppelte Karten, Matchwechsel und das Replay-Poolmodell bei fehlenden oder widersprüchlichen Beobachtungen.
 
-Nächste Etappe sind die eigene Startauswahl mit Reroll-Historie und der Ergebnisraum der Startkombinationen. Datenbefund, Replay-Fixture und Umsetzungsschritte stehen im [V2-Plan](STARTAUSWAHL_V2.md).
+Datenbefund, Replay-Fixture und offene Annahmen zur Startauswahl stehen im [V2-Plan](STARTAUSWAHL_V2.md).
