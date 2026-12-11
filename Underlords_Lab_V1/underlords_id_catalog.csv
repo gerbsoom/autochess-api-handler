@@ -1,0 +1,170 @@
+﻿Typ;ID;Name (Arbeitsstand);Namensstatus;Keyword-Kombinationen;Shop-Goldkosten;Sterne beobachtet;Partien beobachtet;Eigene Item-Angebote;Eigene Item-Erwerbe;Hinweis;Item-Key (statisch);Item-Typ (statisch);Item-Tier set_base;Item-Tier set_balance
+unit;1;Axt (Axe);bestätigt (Freistil + Positionsabgleich);34,52;5;1;1;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;2;Verzauberin (Enchantress);bestätigt (Freistil + Positionsabgleich);44,53;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;4;Stoßzahn (Tusk);bestätigt (Freistil + Positionsabgleich);24,35;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;5;Drow-Waldläuferin (Drow Ranger);bestätigt (Freistil + Positionsabgleich);13,18,54;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;6;Kopfgeldjäger (Bounty Hunter);bestätigt (Freistil + Positionsabgleich);15,47;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;8;Schattenschamane (Shadow Shaman);bestätigt (Freistil + Positionsabgleich);12,39;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;9;Fledermausreiter (Batrider);bestätigt (Freistil + Positionsabgleich);12,19;1;1,2;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;11;Antimage (Anti-Mage);bestätigt (Freistil + Positionsabgleich);18,47;1;1,2;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;13;Kristallmaid (Crystal Maiden);bestätigt (Freistil + Positionsabgleich);8,20;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;14;Bestienmeister (Beastmaster);bestätigt (Freistil + Positionsabgleich);18,34,44;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;15;Moloch (Juggernaut);bestätigt (Freistil + Positionsabgleich);18,34,45 | 34,45;2;1,2;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;17;Queen of Pain;bestätigt (Freistil + Positionsabgleich);2,15,48;2;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;18;Puck;bestätigt (Freistil + Positionsabgleich);3,20;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;20;Slardar;bestätigt (Freistil + Positionsabgleich);9,24;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;21;Chaosritter (Chaos Knight);bestätigt (Freistil + Positionsabgleich);2,19;2;1,2;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;22;Treant-Beschützer (Treant Protector);bestätigt (Freistil + Positionsabgleich);44,53;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;24;Luna;bestätigt (Freistil + Positionsabgleich);18,19,54 | 19,54;2;1,2;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;25;Prophet der Natur (Nature’s Prophet);bestätigt (Freistil + Positionsabgleich);39,44;2;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;26;Lykan (Lycan);bestätigt (Freistil + Positionsabgleich);8,35,39;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;27;Venomant (Venomancer);bestätigt (Freistil + Positionsabgleich);9,39,48;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;28;Omniritter (Omniknight);bestätigt (Freistil + Positionsabgleich);8,19,53;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt; ersetzt vorläufige Zuordnung Kunkka";;;;
+unit;30;Windläuferin (Windranger);bestätigt (Freistil + Positionsabgleich);18,54;2;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;31;Phantom Assassin;bestätigt (Freistil + Positionsabgleich);15,45;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;32;Abaddon;bestätigt (Freistil + Positionsabgleich);19,42;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;34;Slark;bestätigt (Freistil + Positionsabgleich);9,15;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;36;Terrorklinge (Terrorblade);bestätigt (Freistil + Positionsabgleich);2,18,42;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;37;Viper;bestätigt (Freistil + Positionsabgleich);3,48;4;1,2;3;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;39;Lina;bestätigt (Freistil + Positionsabgleich);8,20;4;1,2;3;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;40;Doom;bestätigt (Freistil + Positionsabgleich);2,52;4;1;3;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;41;Kunkka;bestätigt (Freistil + Positionsabgleich);8,24,45;2;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt; ersetzt vorläufige Zuordnung Omniritter";;;;
+unit;42;Trollkrieger (Troll Warlord);bestätigt (Freistil + Positionsabgleich);12,24;5;1;1;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;43;Hüter des Lichts (Keeper of the Light);bestätigt (Freistil + Positionsabgleich);8,20;5;1;2;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;45;Templer-Assassinin (Templar Assassin);bestätigt (Freistil + Positionsabgleich);15,54,55;4;1,2;3;;;"Simulator 2026-12-10; Tier und Position bestätigt; Screenshot-Identifikation und Allianz-Abgleich (Templar Assassin)";;;;
+unit;46;Alchemist;bestätigt (Freistil + Positionsabgleich);47,48,52;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;48;Medusa;bestätigt (Freistil + Positionsabgleich);9,18;5;1;2;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;49;Drachenritter (Dragon Knight);bestätigt (Freistil + Positionsabgleich);3,8,19;5;1;1;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;50;Einsamer Druide (Lone Druid);bestätigt (Freistil + Positionsabgleich);35,39,44;4;1;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;52;Lich;bestätigt (Freistil + Positionsabgleich);20,42;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;53;Gezeitenjäger (Tidehunter);bestätigt (Freistil + Positionsabgleich);9,24;4;1,2;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;81;Pudge;bestätigt (Freistil + Positionsabgleich);13,24;2;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;86;Mirana;bestätigt (Freistil + Positionsabgleich);18,54;4;1,2;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;96;Gesichtslose Leere (Faceless Void);bestätigt (Freistil + Positionsabgleich);15,55;5;1;1;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;97;Legionskommandantin (Legion Commander);bestätigt (Freistil + Positionsabgleich);8,50;2;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;109;Borstenrücken (Bristleback);bestätigt (Freistil + Positionsabgleich);34,35;2;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;110;Sven;bestätigt (Freistil + Positionsabgleich);19,45,47;4;1;3;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;111;Magnus;bestätigt (Freistil + Positionsabgleich);35,44;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;112;Dazzle;bestätigt (Freistil + Positionsabgleich);12,48,53;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;113;Shadow Demon;bestätigt (Freistil + Positionsabgleich);2,13;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;114;Lifestealer;bestätigt (Freistil + Positionsabgleich);13,52;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;121;Sturmgeist (Storm Spirit);bestätigt (Freistil + Positionsabgleich);20,40;2;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;122;Glutgeist (Ember Spirit);bestätigt (Freistil + Positionsabgleich);15,40,45;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;123;Erdgeist (Earth Spirit);bestätigt (Freistil + Positionsabgleich);24,40;2;1,2;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;124;Leerengeist (Void Spirit);bestätigt (Freistil + Positionsabgleich);40,55;4;1;3;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;125;Tante Knisterkeks (Snapfire);bestätigt (Freistil + Positionsabgleich);3,34;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;127;;offen;;;0;3;;;placeable_item;;;;
+unit;130;Death Prophet;bestätigt (Freistil + Positionsabgleich);13,42;4;1,2,3;3;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;131;Vengeful Spirit;bestätigt (Freistil + Positionsabgleich);13,42;1;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;132;Meepo;bestätigt (Freistil + Positionsabgleich);18,39,47 | 39,47;2;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;133;Spirit Breaker;bestätigt (Freistil + Positionsabgleich);35,52;2;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;134;Schemen (Spectre);bestätigt (Freistil + Positionsabgleich);2,55;3;1,2,3;4;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;135;Pangolier;bestätigt (Freistil + Positionsabgleich);35,45;4;1,2,3;2;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;136;Rubick;bestätigt (Freistil + Positionsabgleich);20,49;4;1,2,3;3;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;137;Wraith King;bestätigt (Freistil + Positionsabgleich);42,45;5;1;1;;;"Simulator 2026-12-10; Tier und Position bestätigt";;;;
+unit;1001;;offen;;;1,2,3,4,5;3;;;underlord_candidate;;;;
+unit;1002;;offen;;;1,2,3,4,5;4;;;underlord_candidate;;;;
+unit;1003;;offen;;;1,2,3,4,5;3;;;underlord_candidate;;;;
+unit;1004;;offen;;;1,2,3,4,5;4;;;underlord_candidate;;;;
+item;10100;Zweihänder;statischer Index + DE-Lokalisierung;;;;3;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";claymore_new;offensive;1;1
+item;10101;Stein der Leere;statischer Index + DE-Lokalisierung;;;;3;2;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";void_stone_new;support;1;1
+item;10102;Lebensstein;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";vitality_booster_new;defensive;1;1
+item;10103;Kettenpanzer;statischer Index + DE-Lokalisierung;;;;3;2;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";chainmail_new;defensive;1;1
+item;10104;Handschuhe der Eile;statischer Index + DE-Lokalisierung;;;;3;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";gloves_of_haste_new;offensive;1;1
+item;10105;Kopfschmuck;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";headdress;defensive;1;1
+item;10106;Makabere Maske;statischer Index + DE-Lokalisierung;;;;4;2;2;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";mask_of_death;defensive;1;1
+item;10107;Kapuze des Widerstands;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";hood_of_defiance_new;defensive;1;1
+item;10108;Kaya;statischer Index + DE-Lokalisierung;;;;4;2;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";kaya;offensive;1;1
+item;10109;Talisman des Ausweichens;statischer Index + DE-Lokalisierung;;;;4;3;2;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";talisman_of_evasion;defensive;1;1
+item;10111;Hand des Midas;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";hand_of_midas;support;3;3
+item;10112;Vorhut;statischer Index + DE-Lokalisierung;;;;3;2;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";vanguard_new;defensive;2;2
+item;10113;Crystalys;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";crystalis;offensive;2;2
+item;10114;Desolator;statischer Index + DE-Lokalisierung;;;;4;2;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";desolator;offensive;2;2
+item;10115;Arkane Stiefel;statischer Index + DE-Lokalisierung;;;;4;2;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";arcane_boots_new;support;2;2
+item;10116;Pike aus Steinhalle;statischer Index + DE-Lokalisierung;;;;2;2;2;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";stonehall_pike;offensive;2;2
+item;10117;Umhang aus Steinhalle;statischer Index + DE-Lokalisierung;;;;4;1;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";stonehall_cloak;defensive;2;2
+item;10118;Blinzeldolch;statischer Index + DE-Lokalisierung;;;;2;0;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";blink_dagger_new;support;2;2
+item;10119;Kugel des Gifts;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";orb_of_venom;support;2;2
+item;10120;Kraftstab;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";force_staff_new;support;2;2
+item;10121;Mahlstrom;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";maelstrom_new;offensive;3;3
+item;10122;Maske des Wahnsinns;statischer Index + DE-Lokalisierung;;;;1;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";mask_of_madness_new;offensive;3;3
+item;10123;Mekansm;statischer Index + DE-Lokalisierung;;;;3;3;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";mekansm_new;defensive;4;4
+item;10124;Klingenpanzer;statischer Index + DE-Lokalisierung;;;;3;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";blade_mail_new;defensive;3;2
+item;10125;Schädelschmetterer;statischer Index + DE-Lokalisierung;;;;2;0;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";basher_new;offensive;3;3
+item;10126;Euls Zepter;statischer Index + DE-Lokalisierung;;;;2;1;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";eul;support;3;3
+item;10127;Silberklinge;statischer Index + DE-Lokalisierung;;;;2;0;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";silver_edge;support;3;3
+item;10140;Vladmirs Opfergabe;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";vladmirs_offering;support;4;5
+item;10141;Ogerkappe;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";big_time_contract;hat;1;1
+item;10142;Kampfeswut;statischer Index + DE-Lokalisierung;;;;3;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";battle_fury_new;offensive;3;3
+item;10143;Stab des dunklen Königs;statischer Index + DE-Lokalisierung;;;;2;1;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";black_king_bar_new;defensive;4;4
+item;10144;Seelenklinge;statischer Index + DE-Lokalisierung;;;;4;4;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";diffusal_blade;offensive;4;4
+item;10145;Mondscherbe;statischer Index + DE-Lokalisierung;;;;3;1;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";moon_shard_new;offensive;4;4
+item;10146;Sense der Vyse;statischer Index + DE-Lokalisierung;;;;1;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";sheepstick_new;support;4;4
+item;10147;Auge der Skadi;statischer Index + DE-Lokalisierung;;;;3;2;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";skadi_new;defensive;4;4
+item;10148;Dagon;statischer Index + DE-Lokalisierung;;;;1;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";dagon_new;offensive;4;4
+item;10149;Äonenscheibe;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";aeon_disk;defensive;3;3
+item;10150;Kugel der Erneuerung;statischer Index + DE-Lokalisierung;;;;3;2;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";refresher_orb_new;support;4;4
+item;10151;Pfeife der Erkenntnis;statischer Index + DE-Lokalisierung;;;;1;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";pipe_new;defensive;3;3
+item;10155;Satanus;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";satanic;defensive;5;5
+item;10156;Glanzklinge;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";radiance_new;offensive;5;5
+item;10157;Göttlicher Degen;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";divine_rapier_new;offensive;5;5
+item;10158;Shivas Panzer;statischer Index + DE-Lokalisierung;;;;2;2;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";shivas_guard_new;defensive;5;5
+item;10159;Blutdorn;statischer Index + DE-Lokalisierung;;;;1;0;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";bloodthorn_new;offensive;5;5
+item;10160;Schmetterling;statischer Index + DE-Lokalisierung;;;;3;2;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";butterfly;offensive;4;4
+item;10161;Herz von Tarrasque;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";heart_of_tarrasque_new;defensive;5;5
+item;10162;Oktarinessenz;statischer Index + DE-Lokalisierung;;;;2;0;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";octarine_essence;support;3;3
+item;10163;Horn des Alpha;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";horn_of_the_alpha;support;5;5
+item;10164;Gewand des Tyrannen;statischer Index + DE-Lokalisierung;;;;1;1;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";vesture_of_the_tyrant;support;5;5
+item;10165;Ägis der Unsterblichkeit;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";aegis_new;support;5;5
+item;10166;Heiltotem;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";healing_ward_new;placeable;4;4
+item;10167;Barrikade;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";barricade_new;placeable;2;2
+item;10168;Grabstein;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";tombstone_new;placeable;5;5
+item;10169;Pappkamerad;statischer Index + DE-Lokalisierung;;;;2;2;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";target_dummy_new;placeable;2;2
+item;10170;Geweihkrone;statischer Index + DE-Lokalisierung;;;;4;4;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";hunting_hat;hat;3;3
+item;10171;Ristul-Krone;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";demon_hat;hat;3;3
+item;10172;Fedora des Beinbrechers;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";brute_hat;hat;3;3
+item;10173;Umhang der Roten Zwillinge;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";dwarf_hat;hat;2;2
+item;10174;Drachenlanze;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";dragon_lance;offensive;2;2
+item;10175;Kadens Klinge;statischer Index + DE-Lokalisierung;;;;1;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";tank_buster;offensive;4;4
+item;10176;Armreif von Mordiggian;statischer Index + DE-Lokalisierung;;;;2;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";armlet;offensive;2;2
+item;10177;Mangobaum;statischer Index + DE-Lokalisierung;;;;3;2;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";mango_tree;placeable;3;3
+item;10178;Unterdrückende Klinge;statischer Index + DE-Lokalisierung;;;;3;2;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";quelling_blade;offensive;2;2
+item;10200;Kopfschmuck;statischer Index + DE-Lokalisierung;;;;2;2;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";headdress_rot1;defensive;1;1
+item;10201;Kapuze des Widerstands;statischer Index + DE-Lokalisierung;;;;2;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";hood_of_defiance_rot1;defensive;1;1
+item;10202;Lebensstein;statischer Index + DE-Lokalisierung;;;;2;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";vitality_booster_rot1;defensive;1;1
+item;10203;Paladinschwert;statischer Index + DE-Lokalisierung;;;;2;0;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";paladin_sword;offensive;2;2
+item;10204;Kugel des Gifts;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";poisoner_hat;hat;2;2
+item;10205;Barrikade;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";barricade_rot1;placeable;2;2
+item;10206;Hellebarde des Himmels;statischer Index + DE-Lokalisierung;;;;3;3;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";heavens_halberd;support;2;2
+item;10207;Nekronomikon;statischer Index + DE-Lokalisierung;;;;3;1;1;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";necronomicon;support;3;3
+item;10208;Piratenhut;statischer Index + DE-Lokalisierung;;;;1;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";swordsman_hat;hat;3;3
+item;10209;Felsmantel;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";craggy_coat;defensive;3;3
+item;10210;Verrückter Tschako;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";witless_shako;defensive;3;3
+item;10211;Mahlstrom;statischer Index + DE-Lokalisierung;;;;;;;"Nur statisch; Ranked-Verfügbarkeit nicht validiert";maelstrom_rot1;offensive;4;4
+item;10212;Stab des Affenkönigs;statischer Index + DE-Lokalisierung;;;;2;1;0;"Item-Tier nicht im Angebot; Statische Tier-Angaben; aktives Set noch nicht validiert";monkey_king_bar;offensive;4;4
+keyword;2;Dämon (Demon);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;3;Drache (Dragon);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;8;Mensch (Human);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;9;Schuppig (Scaled);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;12;Troll;bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;13;Herzlos (Heartless);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;15;Assassine (Assassin);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;18;Jäger (Hunter);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;19;Ritter (Knight);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;20;Magier (Mage);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;24;Krieger (Warrior);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;34;Stämmig (Brawny);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;35;Wild (Savage);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;39;Beschwörer (Summoner);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;40;Geist (Spirit);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;42;Gefallen (Fallen);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;44;Schamane (Shaman);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;45;Schwertkämpfer (Swordsman);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;47;Schurke (Rogue);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;48;Giftler (Poisoner);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Dazzle (#112) bestätigt Giftler bzw. Axe (#1) bestätigt Brute; Abgleich mit Patchnotes";;;;
+keyword;49;Magus;bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;50;Champion;bestätigt (Freistil + Allianz-Abgleich);;;;;;;Legion Commander (#97): 8,50;;;;
+keyword;52;Raufbold (Brute);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Dazzle (#112) bestätigt Giftler bzw. Axe (#1) bestätigt Brute; Abgleich mit Patchnotes";;;;
+keyword;53;Heiler (Healer);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;54;Wachsam (Vigilant);bestätigt (Freistil + Allianz-Abgleich);;;;;;;"Freistil 2026-12-10; Allianzbezeichnungen u.a. Patch 2020-08-27";;;;
+keyword;55;Leere (Void);bestätigt (Freistil + Allianz-Abgleich);;;;;;;Void Spirit, Spectre, Faceless Void, Templar Assassin;;;;

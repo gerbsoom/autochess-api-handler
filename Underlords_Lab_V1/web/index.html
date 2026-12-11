@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Underlords Lab | Match Explorer</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="topbar"><div class="brand"><div class="logo">UL</div><div><h1>UNDERLORDS <span>LAB</span></h1><p>Match Explorer · V1</p></div></div><div id="connection" class="pill">Verbinde …</div></header>
+<main>
+<section class="toolbar" aria-label="Ansicht">
+ <div><p class="eyebrow" id="mode-label">ANALYTICS LAB</p><h2 id="player-title">Warte auf Daten</h2><p id="subtitle">Lade Zustandsmodell …</p></div>
+ <div id="replay-controls" hidden><label for="match">Partie</label><select id="match"></select><label for="round">Kampfrunde</label><select id="round"></select></div>
+</section>
+<div id="error" class="error" hidden role="alert"></div>
+<div class="metrics" id="metrics"></div>
+<div class="layout">
+ <section class="panel board-panel"><div class="panel-head"><div><p class="eyebrow">POSITIONEN</p><h3>Spielfeld</h3></div><span class="tag" id="board-count">—</span></div>
+ <div class="board-label"><span>FRONT · y=3</span><span>Gegnerseite</span></div><div class="board" id="board" aria-label="Spielfeld"></div><div class="board-label"><span>HINTEN · y=0</span><span>x: 0–7</span></div>
+ <h4>Reservebank</h4><div class="bench" id="bench"></div><div class="legend"><span>Tier = Farbstreifen</span><span>★ = Sternstufe</span><span>UL = Underlord</span></div>
+ </section>
+ <aside class="right">
+ <section class="panel"><div class="panel-head"><div><p class="eyebrow">SYNERGIEN</p><h3>Allianzen</h3></div></div><div id="alliances" class="alliance-list"></div></section>
+ <section class="panel"><div class="panel-head"><div><p class="eyebrow">AUSRÜSTUNG</p><h3>Gegenstände</h3></div></div><div id="items" class="items"></div></section>
+ </aside>
+</div>
+<section class="panel shop-panel"><div class="panel-head"><div><p class="eyebrow">PRIVATE STATE</p><h3>Shop</h3></div><span class="tag" id="shop-label">—</span></div><div id="shop" class="shop"></div></section>
+<section class="panel status"><div><strong>Collector / Replay</strong><p id="status-note">—</p></div><span id="sequence" class="mono">SEQ —</span></section>
+</main><footer>Lokale Daten · kein Overlay · keine Gegnerdaten im Live-Modus · keine Automatisierung von Spielaktionen</footer>
+<script src="/app.js" defer></script></body></html>
