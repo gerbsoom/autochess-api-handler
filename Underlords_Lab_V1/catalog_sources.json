@@ -1,0 +1,21 @@
+{
+  "community": {
+    "repository": "Johannes-T-E/dota-underlords_game-state-interface",
+    "commit": "ed98e94031f406fac5753bc2f06e59ac7b180123",
+    "license": "README states MIT. No separate license file at this commit. Game data rights are not specified.",
+    "files": {
+      "frontend/public/underlords_heroes.json": "7f337d36bccf2f34f6d9c3286d969294cd1d1d9b5f2d9ebde1e376c5752eca4c",
+      "frontend/public/items.json": "c34e7222e921d2c4946c44a487a52c78d4fa85378355caca4bef7a1564288fae",
+      "frontend/public/synergy_keyword_mappings.json": "3ab56282b4461cfcb657c0ae395ed5af4181241c364562b0fe2866f2fcdeba6c"
+    }
+  },
+  "steamtracking": {
+    "repository": "SteamTracking/GameTracking-Underlords",
+    "commit": "524394232a4ca296050e7873d31cc466335fcaba",
+    "license": "Archive of Valve game files. No redistribution license for the game text was identified.",
+    "files": {
+      "game/dac/panorama/localization/dac_german.txt": "97829a2db6db57298ca504d9d1d4c814a1af4d50d759db9040d085e4903e60d5",
+      "game/dac/panorama/localization/dac_english.txt": "b376274c07130b92f062f8e9e8783a9427d5b32d953af88be146c0c542f81384"
+    }
+  }
+}

@@ -43,4 +43,22 @@ class LabTests(unittest.TestCase):
         self.assertEqual(core.dispatch("GET","/api/v1/state",{})[0],200)
         self.assertEqual(core.dispatch("GET","/not-found",{})[0],404)
         core.close()
+
+    def test_static_catalog(self):
+        core = Application(Namespace(live=False, replay_db=ROOT / "demo.sqlite", account_id=84741301))
+        self.addCleanup(core.close)
+        status, _, body = core.dispatch("GET", "/api/v2/catalog", {})
+        self.assertEqual(status, 200)
+        catalog = json.loads(body)
+        blade_mail = catalog["items"]["10124"]
+        self.assertEqual(blade_mail["set_base"]["name_de"], "Klingenpanzer")
+        self.assertEqual(blade_mail["set_base"]["tier"], 3)
+        self.assertEqual(blade_mail["set_balance"]["tier"], 2)
+        self.assertEqual(catalog["units"]["117"]["kind"], "placeable")
+        self.assertEqual(catalog["units"]["117"]["name_de"], "Pappkamerad")
+        self.assertIsNone(catalog["manifest"]["active_set"])
+        status, _, body = core.dispatch("GET", "/api/v1/catalog", {})
+        self.assertEqual(status, 200)
+        self.assertEqual(json.loads(body)["item"]["10124"], self.catalog.get("item", 10124))
+
 if __name__=="__main__":unittest.main()

@@ -3,6 +3,7 @@ import argparse
 import json
 from pathlib import Path
 from urllib.parse import urlsplit, parse_qs
+from import_catalog import CATALOG_PATH
 from state_model import Catalog, ROOT
 from collector_service import Capture
 from replay import Replay
@@ -29,6 +30,8 @@ class Application:
             if path=="/api/v1/health":
                 return response(200,self.capture.health() if self.capture else {"mode":"replay","database":self.replay.path.name})
             if path=="/api/v1/catalog":return response(200,self.catalog.rows)
+            if path=="/api/v2/catalog":
+                return 200,"application/json; charset=utf-8",CATALOG_PATH.read_bytes()
             if path=="/api/v1/matches":
                 return response(200,self.replay.matches() if self.replay else [])
             if path=="/api/v1/rounds":

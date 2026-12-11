@@ -346,6 +346,10 @@ paket-files/
 # Python Tools for Visual Studio (PTVS)
 **/__pycache__/
 *.pyc
+/Underlords_Lab_V1/data/catalog-source/
+/Underlords_Lab_V1/data/stats.sqlite
+/Underlords_Lab_V1/data/stats.sqlite-shm
+/Underlords_Lab_V1/data/stats.sqlite-wal
 
 # Cake - Uncomment if you are using it
 #tools/**

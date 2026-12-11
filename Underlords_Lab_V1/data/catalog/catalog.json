@@ -1,0 +1,3059 @@
+{
+  "items": {
+    "10100": {
+      "set_balance": {
+        "description_token": "#dac_item_claymore_desc",
+        "id": 10100,
+        "key": "claymore_new",
+        "name_de": "Zweihänder",
+        "name_en": "Claymore",
+        "name_token": "#dac_item_claymore",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_claymore_desc",
+        "id": 10100,
+        "key": "claymore_new",
+        "name_de": "Zweihänder",
+        "name_en": "Claymore",
+        "name_token": "#dac_item_claymore",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_offensive"
+      }
+    },
+    "10101": {
+      "set_balance": {
+        "description_token": "#dac_item_void_stone_desc",
+        "id": 10101,
+        "key": "void_stone_new",
+        "name_de": "Stein der Leere",
+        "name_en": "Void Stone",
+        "name_token": "#dac_item_void_stone",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_void_stone_desc",
+        "id": 10101,
+        "key": "void_stone_new",
+        "name_de": "Stein der Leere",
+        "name_en": "Void Stone",
+        "name_token": "#dac_item_void_stone",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_support"
+      }
+    },
+    "10102": {
+      "set_balance": {
+        "description_token": "#dac_item_vitality_booster_desc",
+        "id": 10102,
+        "key": "vitality_booster_new",
+        "name_de": "Lebensstein",
+        "name_en": "Vitality Booster",
+        "name_token": "#dac_item_vitality_booster",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_vitality_booster_desc",
+        "id": 10102,
+        "key": "vitality_booster_new",
+        "name_de": "Lebensstein",
+        "name_en": "Vitality Booster",
+        "name_token": "#dac_item_vitality_booster",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_defensive"
+      }
+    },
+    "10103": {
+      "set_balance": {
+        "description_token": "#dac_item_chainmail_desc",
+        "id": 10103,
+        "key": "chainmail_new",
+        "name_de": "Kettenpanzer",
+        "name_en": "Chainmail",
+        "name_token": "#dac_item_chainmail",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_chainmail_desc",
+        "id": 10103,
+        "key": "chainmail_new",
+        "name_de": "Kettenpanzer",
+        "name_en": "Chainmail",
+        "name_token": "#dac_item_chainmail",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_defensive"
+      }
+    },
+    "10104": {
+      "set_balance": {
+        "description_token": "#dac_item_gloves_of_haste_desc",
+        "id": 10104,
+        "key": "gloves_of_haste_new",
+        "name_de": "Handschuhe der Eile",
+        "name_en": "Gloves of Haste",
+        "name_token": "#dac_item_gloves_of_haste",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_gloves_of_haste_desc",
+        "id": 10104,
+        "key": "gloves_of_haste_new",
+        "name_de": "Handschuhe der Eile",
+        "name_en": "Gloves of Haste",
+        "name_token": "#dac_item_gloves_of_haste",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_offensive"
+      }
+    },
+    "10105": {
+      "set_balance": {
+        "description_token": "#dac_item_headdress_desc",
+        "id": 10105,
+        "key": "headdress",
+        "name_de": "Kopfschmuck",
+        "name_en": "Headdress",
+        "name_token": "#dac_item_headdress",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_headdress_desc",
+        "id": 10105,
+        "key": "headdress",
+        "name_de": "Kopfschmuck",
+        "name_en": "Headdress",
+        "name_token": "#dac_item_headdress",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_defensive"
+      }
+    },
+    "10106": {
+      "set_balance": {
+        "description_token": "#dac_item_mask_of_death_desc",
+        "id": 10106,
+        "key": "mask_of_death",
+        "name_de": "Makabere Maske",
+        "name_en": "Morbid Mask",
+        "name_token": "#dac_item_mask_of_death",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_mask_of_death_desc",
+        "id": 10106,
+        "key": "mask_of_death",
+        "name_de": "Makabere Maske",
+        "name_en": "Morbid Mask",
+        "name_token": "#dac_item_mask_of_death",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_defensive"
+      }
+    },
+    "10107": {
+      "set_balance": {
+        "description_token": "#dac_item_hood_of_defiance_desc",
+        "id": 10107,
+        "key": "hood_of_defiance_new",
+        "name_de": "Kapuze des Widerstands",
+        "name_en": "Hood of Defiance",
+        "name_token": "#dac_item_hood_of_defiance",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_hood_of_defiance_desc",
+        "id": 10107,
+        "key": "hood_of_defiance_new",
+        "name_de": "Kapuze des Widerstands",
+        "name_en": "Hood of Defiance",
+        "name_token": "#dac_item_hood_of_defiance",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_defensive"
+      }
+    },
+    "10108": {
+      "set_balance": {
+        "description_token": "#dac_item_kaya_desc",
+        "id": 10108,
+        "key": "kaya",
+        "name_de": "Kaya",
+        "name_en": "Kaya",
+        "name_token": "#dac_item_kaya",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_kaya_desc",
+        "id": 10108,
+        "key": "kaya",
+        "name_de": "Kaya",
+        "name_en": "Kaya",
+        "name_token": "#dac_item_kaya",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_offensive"
+      }
+    },
+    "10109": {
+      "set_balance": {
+        "description_token": "#dac_item_talisman_of_evasion_desc",
+        "id": 10109,
+        "key": "talisman_of_evasion",
+        "name_de": "Talisman des Ausweichens",
+        "name_en": "Talisman of Evasion",
+        "name_token": "#dac_item_talisman_of_evasion",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_talisman_of_evasion_desc",
+        "id": 10109,
+        "key": "talisman_of_evasion",
+        "name_de": "Talisman des Ausweichens",
+        "name_en": "Talisman of Evasion",
+        "name_token": "#dac_item_talisman_of_evasion",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_defensive"
+      }
+    },
+    "10111": {
+      "set_balance": {
+        "description_token": "#dac_item_hand_of_midas_desc",
+        "id": 10111,
+        "key": "hand_of_midas",
+        "name_de": "Hand des Midas",
+        "name_en": "Hand of Midas",
+        "name_token": "#dac_item_hand_of_midas",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_hand_of_midas_desc",
+        "id": 10111,
+        "key": "hand_of_midas",
+        "name_de": "Hand des Midas",
+        "name_en": "Hand of Midas",
+        "name_token": "#dac_item_hand_of_midas",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_support"
+      }
+    },
+    "10112": {
+      "set_balance": {
+        "description_token": "#dac_item_vanguard_desc",
+        "id": 10112,
+        "key": "vanguard_new",
+        "name_de": "Vorhut",
+        "name_en": "Vanguard",
+        "name_token": "#dac_item_vanguard",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_vanguard_desc",
+        "id": 10112,
+        "key": "vanguard_new",
+        "name_de": "Vorhut",
+        "name_en": "Vanguard",
+        "name_token": "#dac_item_vanguard",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_defensive"
+      }
+    },
+    "10113": {
+      "set_balance": {
+        "description_token": "#dac_item_crystalis_desc",
+        "id": 10113,
+        "key": "crystalis",
+        "name_de": "Crystalys",
+        "name_en": "Crystalys",
+        "name_token": "#dac_item_crystalis",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_crystalis_desc",
+        "id": 10113,
+        "key": "crystalis",
+        "name_de": "Crystalys",
+        "name_en": "Crystalys",
+        "name_token": "#dac_item_crystalis",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_offensive"
+      }
+    },
+    "10114": {
+      "set_balance": {
+        "description_token": "#dac_item_desolator_desc",
+        "id": 10114,
+        "key": "desolator",
+        "name_de": "Desolator",
+        "name_en": "Desolator",
+        "name_token": "#dac_item_desolator",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_desolator_desc",
+        "id": 10114,
+        "key": "desolator",
+        "name_de": "Desolator",
+        "name_en": "Desolator",
+        "name_token": "#dac_item_desolator",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_offensive"
+      }
+    },
+    "10115": {
+      "set_balance": {
+        "description_token": "#dac_item_arcane_boots_desc",
+        "id": 10115,
+        "key": "arcane_boots_new",
+        "name_de": "Arkane Stiefel",
+        "name_en": "Arcane Boots",
+        "name_token": "#dac_item_arcane_boots",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_arcane_boots_desc",
+        "id": 10115,
+        "key": "arcane_boots_new",
+        "name_de": "Arkane Stiefel",
+        "name_en": "Arcane Boots",
+        "name_token": "#dac_item_arcane_boots",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_support"
+      }
+    },
+    "10116": {
+      "set_balance": {
+        "description_token": "#dac_item_stonehall_pike_desc",
+        "id": 10116,
+        "key": "stonehall_pike",
+        "name_de": "Pike aus Steinhalle",
+        "name_en": "Stonehall Pike",
+        "name_token": "#dac_item_stonehall_pike",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_stonehall_pike_desc",
+        "id": 10116,
+        "key": "stonehall_pike",
+        "name_de": "Pike aus Steinhalle",
+        "name_en": "Stonehall Pike",
+        "name_token": "#dac_item_stonehall_pike",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_offensive"
+      }
+    },
+    "10117": {
+      "set_balance": {
+        "description_token": "#dac_item_stonehall_cloak_desc",
+        "id": 10117,
+        "key": "stonehall_cloak",
+        "name_de": "Umhang aus Steinhalle",
+        "name_en": "Stonehall Cloak",
+        "name_token": "#dac_item_stonehall_cloak",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_stonehall_cloak_desc",
+        "id": 10117,
+        "key": "stonehall_cloak",
+        "name_de": "Umhang aus Steinhalle",
+        "name_en": "Stonehall Cloak",
+        "name_token": "#dac_item_stonehall_cloak",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_defensive"
+      }
+    },
+    "10118": {
+      "set_balance": {
+        "description_token": "#dac_item_blink_dagger_desc",
+        "id": 10118,
+        "key": "blink_dagger_new",
+        "name_de": "Blinzeldolch",
+        "name_en": "Blink Dagger",
+        "name_token": "#dac_item_blink_dagger",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_blink_dagger_desc",
+        "id": 10118,
+        "key": "blink_dagger_new",
+        "name_de": "Blinzeldolch",
+        "name_en": "Blink Dagger",
+        "name_token": "#dac_item_blink_dagger",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_support"
+      }
+    },
+    "10119": {
+      "set_balance": {
+        "description_token": "#dac_item_orb_of_venom_desc",
+        "id": 10119,
+        "key": "orb_of_venom",
+        "name_de": "Kugel des Gifts",
+        "name_en": "Orb of Venom",
+        "name_token": "#dac_item_orb_of_venom",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_orb_of_venom_desc",
+        "id": 10119,
+        "key": "orb_of_venom",
+        "name_de": "Kugel des Gifts",
+        "name_en": "Orb of Venom",
+        "name_token": "#dac_item_orb_of_venom",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_support"
+      }
+    },
+    "10120": {
+      "set_balance": {
+        "description_token": "#dac_item_force_staff_desc",
+        "id": 10120,
+        "key": "force_staff_new",
+        "name_de": "Kraftstab",
+        "name_en": "Force Staff",
+        "name_token": "#dac_item_force_staff",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_force_staff_desc",
+        "id": 10120,
+        "key": "force_staff_new",
+        "name_de": "Kraftstab",
+        "name_en": "Force Staff",
+        "name_token": "#dac_item_force_staff",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_support"
+      }
+    },
+    "10121": {
+      "set_balance": {
+        "description_token": "#dac_item_maelstrom_desc",
+        "id": 10121,
+        "key": "maelstrom_new",
+        "name_de": "Mahlstrom",
+        "name_en": "Maelstrom",
+        "name_token": "#dac_item_maelstrom",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_maelstrom_desc",
+        "id": 10121,
+        "key": "maelstrom_new",
+        "name_de": "Mahlstrom",
+        "name_en": "Maelstrom",
+        "name_token": "#dac_item_maelstrom",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_offensive"
+      }
+    },
+    "10122": {
+      "set_balance": {
+        "description_token": "#dac_item_mask_of_madness_desc",
+        "id": 10122,
+        "key": "mask_of_madness_new",
+        "name_de": "Maske des Wahnsinns",
+        "name_en": "Mask of Madness",
+        "name_token": "#dac_item_mask_of_madness",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_mask_of_madness_desc",
+        "id": 10122,
+        "key": "mask_of_madness_new",
+        "name_de": "Maske des Wahnsinns",
+        "name_en": "Mask of Madness",
+        "name_token": "#dac_item_mask_of_madness",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_offensive"
+      }
+    },
+    "10123": {
+      "set_balance": {
+        "description_token": "#dac_item_mekansm_desc",
+        "id": 10123,
+        "key": "mekansm_new",
+        "name_de": "Mekansm",
+        "name_en": "Mekansm",
+        "name_token": "#dac_item_mekansm",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_mekansm_desc",
+        "id": 10123,
+        "key": "mekansm_new",
+        "name_de": "Mekansm",
+        "name_en": "Mekansm",
+        "name_token": "#dac_item_mekansm",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_defensive"
+      }
+    },
+    "10124": {
+      "set_balance": {
+        "description_token": "#dac_item_blade_mail_desc",
+        "id": 10124,
+        "key": "blade_mail_new",
+        "name_de": "Klingenpanzer",
+        "name_en": "Blade Mail",
+        "name_token": "#dac_item_blade_mail",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_blade_mail_desc",
+        "id": 10124,
+        "key": "blade_mail_new",
+        "name_de": "Klingenpanzer",
+        "name_en": "Blade Mail",
+        "name_token": "#dac_item_blade_mail",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_defensive"
+      }
+    },
+    "10125": {
+      "set_balance": {
+        "description_token": "#dac_item_basher_desc",
+        "id": 10125,
+        "key": "basher_new",
+        "name_de": "Schädelschmetterer",
+        "name_en": "Skull Basher",
+        "name_token": "#dac_item_basher",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_basher_desc",
+        "id": 10125,
+        "key": "basher_new",
+        "name_de": "Schädelschmetterer",
+        "name_en": "Skull Basher",
+        "name_token": "#dac_item_basher",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_offensive"
+      }
+    },
+    "10126": {
+      "set_balance": {
+        "description_token": "#dac_item_eul_desc",
+        "id": 10126,
+        "key": "eul",
+        "name_de": "Euls Zepter",
+        "name_en": "Eul's Scepter",
+        "name_token": "#dac_item_eul",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_eul_desc",
+        "id": 10126,
+        "key": "eul",
+        "name_de": "Euls Zepter",
+        "name_en": "Eul's Scepter",
+        "name_token": "#dac_item_eul",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_support"
+      }
+    },
+    "10127": {
+      "set_balance": {
+        "description_token": "#dac_item_silver_edge_desc",
+        "id": 10127,
+        "key": "silver_edge",
+        "name_de": "Silberklinge",
+        "name_en": "Silver Edge",
+        "name_token": "#dac_item_silver_edge",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_silver_edge_desc",
+        "id": 10127,
+        "key": "silver_edge",
+        "name_de": "Silberklinge",
+        "name_en": "Silver Edge",
+        "name_token": "#dac_item_silver_edge",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_support"
+      }
+    },
+    "10140": {
+      "set_balance": {
+        "description_token": "#dac_item_vladmirs_offering_desc",
+        "id": 10140,
+        "key": "vladmirs_offering",
+        "name_de": "Vladmirs Opfergabe",
+        "name_en": "Vladmir's Offering",
+        "name_token": "#dac_item_vladmirs_offering",
+        "set": "set_balance",
+        "tier": 5,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_vladmirs_offering_desc",
+        "id": 10140,
+        "key": "vladmirs_offering",
+        "name_de": "Vladmirs Opfergabe",
+        "name_en": "Vladmir's Offering",
+        "name_token": "#dac_item_vladmirs_offering",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_support"
+      }
+    },
+    "10141": {
+      "set_balance": {
+        "description_token": "#dac_item_big_time_contract_desc",
+        "id": 10141,
+        "key": "big_time_contract",
+        "name_de": "Ogerkappe",
+        "name_en": "Ogre Cap",
+        "name_token": "#dac_item_big_time_contract",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_hat"
+      },
+      "set_base": {
+        "description_token": "#dac_item_big_time_contract_desc",
+        "id": 10141,
+        "key": "big_time_contract",
+        "name_de": "Ogerkappe",
+        "name_en": "Ogre Cap",
+        "name_token": "#dac_item_big_time_contract",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_hat"
+      }
+    },
+    "10142": {
+      "set_balance": {
+        "description_token": "#dac_item_battle_fury_desc",
+        "id": 10142,
+        "key": "battle_fury_new",
+        "name_de": "Kampfeswut",
+        "name_en": "Battle Fury",
+        "name_token": "#dac_item_battle_fury",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_battle_fury_desc",
+        "id": 10142,
+        "key": "battle_fury_new",
+        "name_de": "Kampfeswut",
+        "name_en": "Battle Fury",
+        "name_token": "#dac_item_battle_fury",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_offensive"
+      }
+    },
+    "10143": {
+      "set_balance": {
+        "description_token": "#dac_item_black_king_bar_desc",
+        "id": 10143,
+        "key": "black_king_bar_new",
+        "name_de": "Stab des dunklen Königs",
+        "name_en": "Black King Bar",
+        "name_token": "#dac_item_black_king_bar",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_black_king_bar_desc",
+        "id": 10143,
+        "key": "black_king_bar_new",
+        "name_de": "Stab des dunklen Königs",
+        "name_en": "Black King Bar",
+        "name_token": "#dac_item_black_king_bar",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_defensive"
+      }
+    },
+    "10144": {
+      "set_balance": {
+        "description_token": "#dac_item_diffusal_blade_desc",
+        "id": 10144,
+        "key": "diffusal_blade",
+        "name_de": "Seelenklinge",
+        "name_en": "Diffusal Blade",
+        "name_token": "#dac_item_diffusal_blade",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_diffusal_blade_desc",
+        "id": 10144,
+        "key": "diffusal_blade",
+        "name_de": "Seelenklinge",
+        "name_en": "Diffusal Blade",
+        "name_token": "#dac_item_diffusal_blade",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_offensive"
+      }
+    },
+    "10145": {
+      "set_balance": {
+        "description_token": "#dac_item_moon_shard_desc",
+        "id": 10145,
+        "key": "moon_shard_new",
+        "name_de": "Mondscherbe",
+        "name_en": "Moon Shard",
+        "name_token": "#dac_item_moon_shard",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_moon_shard_desc",
+        "id": 10145,
+        "key": "moon_shard_new",
+        "name_de": "Mondscherbe",
+        "name_en": "Moon Shard",
+        "name_token": "#dac_item_moon_shard",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_offensive"
+      }
+    },
+    "10146": {
+      "set_balance": {
+        "description_token": "#dac_item_sheepstick_desc",
+        "id": 10146,
+        "key": "sheepstick_new",
+        "name_de": "Sense der Vyse",
+        "name_en": "Scythe of Vyse",
+        "name_token": "#dac_item_sheepstick",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_sheepstick_desc",
+        "id": 10146,
+        "key": "sheepstick_new",
+        "name_de": "Sense der Vyse",
+        "name_en": "Scythe of Vyse",
+        "name_token": "#dac_item_sheepstick",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_support"
+      }
+    },
+    "10147": {
+      "set_balance": {
+        "description_token": "#dac_item_skadi_desc",
+        "id": 10147,
+        "key": "skadi_new",
+        "name_de": "Auge der Skadi",
+        "name_en": "Eye of Skadi",
+        "name_token": "#dac_item_skadi",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_skadi_desc",
+        "id": 10147,
+        "key": "skadi_new",
+        "name_de": "Auge der Skadi",
+        "name_en": "Eye of Skadi",
+        "name_token": "#dac_item_skadi",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_defensive"
+      }
+    },
+    "10148": {
+      "set_balance": {
+        "description_token": "#dac_item_dagon_desc",
+        "id": 10148,
+        "key": "dagon_new",
+        "name_de": "Dagon",
+        "name_en": "Dagon",
+        "name_token": "#dac_item_dagon",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_dagon_desc",
+        "id": 10148,
+        "key": "dagon_new",
+        "name_de": "Dagon",
+        "name_en": "Dagon",
+        "name_token": "#dac_item_dagon",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_offensive"
+      }
+    },
+    "10149": {
+      "set_balance": {
+        "description_token": "#dac_item_aeon_disk_desc",
+        "id": 10149,
+        "key": "aeon_disk",
+        "name_de": "Äonenscheibe",
+        "name_en": "Aeon Disk",
+        "name_token": "#dac_item_aeon_disk",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_aeon_disk_desc",
+        "id": 10149,
+        "key": "aeon_disk",
+        "name_de": "Äonenscheibe",
+        "name_en": "Aeon Disk",
+        "name_token": "#dac_item_aeon_disk",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_defensive"
+      }
+    },
+    "10150": {
+      "set_balance": {
+        "description_token": "#dac_item_refresher_orb_desc",
+        "id": 10150,
+        "key": "refresher_orb_new",
+        "name_de": "Kugel der Erneuerung",
+        "name_en": "Refresher Orb",
+        "name_token": "#dac_item_refresher_orb",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_refresher_orb_desc",
+        "id": 10150,
+        "key": "refresher_orb_new",
+        "name_de": "Kugel der Erneuerung",
+        "name_en": "Refresher Orb",
+        "name_token": "#dac_item_refresher_orb",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_support"
+      }
+    },
+    "10151": {
+      "set_balance": {
+        "description_token": "#dac_item_pipe_of_insight_desc",
+        "id": 10151,
+        "key": "pipe_new",
+        "name_de": "Pfeife der Erkenntnis",
+        "name_en": "Pipe of Insight",
+        "name_token": "#dac_item_pipe_of_insight",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_pipe_of_insight_desc",
+        "id": 10151,
+        "key": "pipe_new",
+        "name_de": "Pfeife der Erkenntnis",
+        "name_en": "Pipe of Insight",
+        "name_token": "#dac_item_pipe_of_insight",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_defensive"
+      }
+    },
+    "10155": {
+      "set_balance": {
+        "description_token": "#dac_item_satanic_desc",
+        "id": 10155,
+        "key": "satanic",
+        "name_de": "Satanus",
+        "name_en": "Satanic",
+        "name_token": "#dac_item_satanic",
+        "set": "set_balance",
+        "tier": 5,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_satanic_desc",
+        "id": 10155,
+        "key": "satanic",
+        "name_de": "Satanus",
+        "name_en": "Satanic",
+        "name_token": "#dac_item_satanic",
+        "set": "set_base",
+        "tier": 5,
+        "type": "equipment_defensive"
+      }
+    },
+    "10156": {
+      "set_balance": {
+        "description_token": "#dac_item_radiance_new_desc",
+        "id": 10156,
+        "key": "radiance_new",
+        "name_de": "Glanzklinge",
+        "name_en": "Radiance",
+        "name_token": "#dac_item_radiance_new",
+        "set": "set_balance",
+        "tier": 5,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_radiance_new_desc",
+        "id": 10156,
+        "key": "radiance_new",
+        "name_de": "Glanzklinge",
+        "name_en": "Radiance",
+        "name_token": "#dac_item_radiance_new",
+        "set": "set_base",
+        "tier": 5,
+        "type": "equipment_offensive"
+      }
+    },
+    "10157": {
+      "set_balance": {
+        "description_token": "#dac_item_divine_rapier_new_desc",
+        "id": 10157,
+        "key": "divine_rapier_new",
+        "name_de": "Göttlicher Degen",
+        "name_en": "Divine Rapier",
+        "name_token": "#dac_item_divine_rapier_new",
+        "set": "set_balance",
+        "tier": 5,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_divine_rapier_new_desc",
+        "id": 10157,
+        "key": "divine_rapier_new",
+        "name_de": "Göttlicher Degen",
+        "name_en": "Divine Rapier",
+        "name_token": "#dac_item_divine_rapier_new",
+        "set": "set_base",
+        "tier": 5,
+        "type": "equipment_offensive"
+      }
+    },
+    "10158": {
+      "set_balance": {
+        "description_token": "#dac_item_shivas_guard_new_desc",
+        "id": 10158,
+        "key": "shivas_guard_new",
+        "name_de": "Shivas Panzer",
+        "name_en": "Shiva's Guard",
+        "name_token": "#dac_item_shivas_guard_new",
+        "set": "set_balance",
+        "tier": 5,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_shivas_guard_new_desc",
+        "id": 10158,
+        "key": "shivas_guard_new",
+        "name_de": "Shivas Panzer",
+        "name_en": "Shiva's Guard",
+        "name_token": "#dac_item_shivas_guard_new",
+        "set": "set_base",
+        "tier": 5,
+        "type": "equipment_defensive"
+      }
+    },
+    "10159": {
+      "set_balance": {
+        "description_token": "#dac_item_bloodthorn_desc",
+        "id": 10159,
+        "key": "bloodthorn_new",
+        "name_de": "Blutdorn",
+        "name_en": "Bloodthorn",
+        "name_token": "#dac_item_bloodthorn",
+        "set": "set_balance",
+        "tier": 5,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_bloodthorn_desc",
+        "id": 10159,
+        "key": "bloodthorn_new",
+        "name_de": "Blutdorn",
+        "name_en": "Bloodthorn",
+        "name_token": "#dac_item_bloodthorn",
+        "set": "set_base",
+        "tier": 5,
+        "type": "equipment_offensive"
+      }
+    },
+    "10160": {
+      "set_balance": {
+        "description_token": "#dac_item_butterfly_desc",
+        "id": 10160,
+        "key": "butterfly",
+        "name_de": "Schmetterling",
+        "name_en": "Butterfly",
+        "name_token": "#dac_item_butterfly",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_butterfly_desc",
+        "id": 10160,
+        "key": "butterfly",
+        "name_de": "Schmetterling",
+        "name_en": "Butterfly",
+        "name_token": "#dac_item_butterfly",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_offensive"
+      }
+    },
+    "10161": {
+      "set_balance": {
+        "description_token": "#dac_item_heart_of_tarrasque_new_desc",
+        "id": 10161,
+        "key": "heart_of_tarrasque_new",
+        "name_de": "Herz von Tarrasque",
+        "name_en": "Heart of Tarrasque",
+        "name_token": "#dac_item_heart_of_tarrasque_new",
+        "set": "set_balance",
+        "tier": 5,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_heart_of_tarrasque_new_desc",
+        "id": 10161,
+        "key": "heart_of_tarrasque_new",
+        "name_de": "Herz von Tarrasque",
+        "name_en": "Heart of Tarrasque",
+        "name_token": "#dac_item_heart_of_tarrasque_new",
+        "set": "set_base",
+        "tier": 5,
+        "type": "equipment_defensive"
+      }
+    },
+    "10162": {
+      "set_balance": {
+        "description_token": "#dac_item_octarine_essence_desc",
+        "id": 10162,
+        "key": "octarine_essence",
+        "name_de": "Oktarinessenz",
+        "name_en": "Octarine Essence",
+        "name_token": "#dac_item_octarine_essence",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_octarine_essence_desc",
+        "id": 10162,
+        "key": "octarine_essence",
+        "name_de": "Oktarinessenz",
+        "name_en": "Octarine Essence",
+        "name_token": "#dac_item_octarine_essence",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_support"
+      }
+    },
+    "10163": {
+      "set_balance": {
+        "description_token": "#dac_item_horn_of_the_alpha_desc",
+        "id": 10163,
+        "key": "horn_of_the_alpha",
+        "name_de": "Horn des Alpha",
+        "name_en": "Horn of the Alpha",
+        "name_token": "#dac_item_horn_of_the_alpha",
+        "set": "set_balance",
+        "tier": 5,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_horn_of_the_alpha_desc",
+        "id": 10163,
+        "key": "horn_of_the_alpha",
+        "name_de": "Horn des Alpha",
+        "name_en": "Horn of the Alpha",
+        "name_token": "#dac_item_horn_of_the_alpha",
+        "set": "set_base",
+        "tier": 5,
+        "type": "equipment_support"
+      }
+    },
+    "10164": {
+      "set_balance": {
+        "description_token": "#dac_item_vesture_of_the_tyrant_desc",
+        "id": 10164,
+        "key": "vesture_of_the_tyrant",
+        "name_de": "Gewand des Tyrannen",
+        "name_en": "Vesture of the Tyrant",
+        "name_token": "#dac_item_vesture_of_the_tyrant",
+        "set": "set_balance",
+        "tier": 5,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_vesture_of_the_tyrant_desc",
+        "id": 10164,
+        "key": "vesture_of_the_tyrant",
+        "name_de": "Gewand des Tyrannen",
+        "name_en": "Vesture of the Tyrant",
+        "name_token": "#dac_item_vesture_of_the_tyrant",
+        "set": "set_base",
+        "tier": 5,
+        "type": "equipment_support"
+      }
+    },
+    "10165": {
+      "set_balance": {
+        "description_token": "#dac_item_aegis_new_desc",
+        "id": 10165,
+        "key": "aegis_new",
+        "name_de": "Ägis der Unsterblichkeit",
+        "name_en": "Aegis of the Immortal",
+        "name_token": "#dac_item_aegis_new",
+        "set": "set_balance",
+        "tier": 5,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_aegis_new_desc",
+        "id": 10165,
+        "key": "aegis_new",
+        "name_de": "Ägis der Unsterblichkeit",
+        "name_en": "Aegis of the Immortal",
+        "name_token": "#dac_item_aegis_new",
+        "set": "set_base",
+        "tier": 5,
+        "type": "equipment_support"
+      }
+    },
+    "10166": {
+      "set_balance": {
+        "description_token": "#dac_item_healing_ward_desc",
+        "id": 10166,
+        "key": "healing_ward_new",
+        "name_de": "Heiltotem",
+        "name_en": "Healing Ward",
+        "name_token": "#dac_item_healing_ward",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "placeable"
+      },
+      "set_base": {
+        "description_token": "#dac_item_healing_ward_desc",
+        "id": 10166,
+        "key": "healing_ward_new",
+        "name_de": "Heiltotem",
+        "name_en": "Healing Ward",
+        "name_token": "#dac_item_healing_ward",
+        "set": "set_base",
+        "tier": 4,
+        "type": "placeable"
+      }
+    },
+    "10167": {
+      "set_balance": {
+        "description_token": "#dac_item_barricade_desc",
+        "id": 10167,
+        "key": "barricade_new",
+        "name_de": "Barrikade",
+        "name_en": "Barricade",
+        "name_token": "#dac_item_barricade",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "placeable"
+      },
+      "set_base": {
+        "description_token": "#dac_item_barricade_desc",
+        "id": 10167,
+        "key": "barricade_new",
+        "name_de": "Barrikade",
+        "name_en": "Barricade",
+        "name_token": "#dac_item_barricade",
+        "set": "set_base",
+        "tier": 2,
+        "type": "placeable"
+      }
+    },
+    "10168": {
+      "set_balance": {
+        "description_token": "#dac_item_tombstone_desc",
+        "id": 10168,
+        "key": "tombstone_new",
+        "name_de": "Grabstein",
+        "name_en": "Tombstone",
+        "name_token": "#dac_item_tombstone",
+        "set": "set_balance",
+        "tier": 5,
+        "type": "placeable"
+      },
+      "set_base": {
+        "description_token": "#dac_item_tombstone_desc",
+        "id": 10168,
+        "key": "tombstone_new",
+        "name_de": "Grabstein",
+        "name_en": "Tombstone",
+        "name_token": "#dac_item_tombstone",
+        "set": "set_base",
+        "tier": 5,
+        "type": "placeable"
+      }
+    },
+    "10169": {
+      "set_balance": {
+        "description_token": "#dac_item_target_dummy_desc",
+        "id": 10169,
+        "key": "target_dummy_new",
+        "name_de": "Pappkamerad",
+        "name_en": "Target Buddy",
+        "name_token": "#dac_item_target_dummy",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "placeable"
+      },
+      "set_base": {
+        "description_token": "#dac_item_target_dummy_desc",
+        "id": 10169,
+        "key": "target_dummy_new",
+        "name_de": "Pappkamerad",
+        "name_en": "Target Buddy",
+        "name_token": "#dac_item_target_dummy",
+        "set": "set_base",
+        "tier": 2,
+        "type": "placeable"
+      }
+    },
+    "10170": {
+      "set_balance": {
+        "description_token": "#dac_item_hunting_hat_desc",
+        "id": 10170,
+        "key": "hunting_hat",
+        "name_de": "Geweihkrone",
+        "name_en": "Crown of Antlers",
+        "name_token": "#dac_item_hunting_hat",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_hat"
+      },
+      "set_base": {
+        "description_token": "#dac_item_hunting_hat_desc",
+        "id": 10170,
+        "key": "hunting_hat",
+        "name_de": "Geweihkrone",
+        "name_en": "Crown of Antlers",
+        "name_token": "#dac_item_hunting_hat",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_hat"
+      }
+    },
+    "10171": {
+      "set_balance": {
+        "description_token": "#dac_item_demon_hat_desc",
+        "id": 10171,
+        "key": "demon_hat",
+        "name_de": "Ristul-Krone",
+        "name_en": "Ristul Circlet",
+        "name_token": "#dac_item_demon_hat",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_hat"
+      },
+      "set_base": {
+        "description_token": "#dac_item_demon_hat_desc",
+        "id": 10171,
+        "key": "demon_hat",
+        "name_de": "Ristul-Krone",
+        "name_en": "Ristul Circlet",
+        "name_token": "#dac_item_demon_hat",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_hat"
+      }
+    },
+    "10172": {
+      "set_balance": {
+        "description_token": "#dac_item_brute_hat_desc",
+        "id": 10172,
+        "key": "brute_hat",
+        "name_de": "Fedora des Beinbrechers",
+        "name_en": "Leg Breaker's Fedora",
+        "name_token": "#dac_item_brute_hat",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_hat"
+      },
+      "set_base": {
+        "description_token": "#dac_item_brute_hat_desc",
+        "id": 10172,
+        "key": "brute_hat",
+        "name_de": "Fedora des Beinbrechers",
+        "name_en": "Leg Breaker's Fedora",
+        "name_token": "#dac_item_brute_hat",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_hat"
+      }
+    },
+    "10173": {
+      "set_balance": {
+        "description_token": "#dac_item_dwarf_hat_desc",
+        "id": 10173,
+        "key": "dwarf_hat",
+        "name_de": "Umhang der Roten Zwillinge",
+        "name_en": "Mantle of the Flayed Twins",
+        "name_token": "#dac_item_dwarf_hat",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_hat"
+      },
+      "set_base": {
+        "description_token": "#dac_item_dwarf_hat_desc",
+        "id": 10173,
+        "key": "dwarf_hat",
+        "name_de": "Umhang der Roten Zwillinge",
+        "name_en": "Mantle of the Flayed Twins",
+        "name_token": "#dac_item_dwarf_hat",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_hat"
+      }
+    },
+    "10174": {
+      "set_balance": {
+        "description_token": "#dac_item_dragon_lance_desc",
+        "id": 10174,
+        "key": "dragon_lance",
+        "name_de": "Drachenlanze",
+        "name_en": "Dragon Lance",
+        "name_token": "#dac_item_dragon_lance",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_dragon_lance_desc",
+        "id": 10174,
+        "key": "dragon_lance",
+        "name_de": "Drachenlanze",
+        "name_en": "Dragon Lance",
+        "name_token": "#dac_item_dragon_lance",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_offensive"
+      }
+    },
+    "10175": {
+      "set_balance": {
+        "description_token": "#dac_item_tank_buster_desc",
+        "id": 10175,
+        "key": "tank_buster",
+        "name_de": "Kadens Klinge",
+        "name_en": "Kaden's Blade",
+        "name_token": "#dac_item_tank_buster",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_tank_buster_desc",
+        "id": 10175,
+        "key": "tank_buster",
+        "name_de": "Kadens Klinge",
+        "name_en": "Kaden's Blade",
+        "name_token": "#dac_item_tank_buster",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_offensive"
+      }
+    },
+    "10176": {
+      "set_balance": {
+        "description_token": "#dac_item_armlet_desc",
+        "id": 10176,
+        "key": "armlet",
+        "name_de": "Armreif von Mordiggian",
+        "name_en": "Armlet of Mordiggian",
+        "name_token": "#dac_item_armlet",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_armlet_desc",
+        "id": 10176,
+        "key": "armlet",
+        "name_de": "Armreif von Mordiggian",
+        "name_en": "Armlet of Mordiggian",
+        "name_token": "#dac_item_armlet",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_offensive"
+      }
+    },
+    "10177": {
+      "set_balance": {
+        "description_token": "#dac_item_mango_tree_desc",
+        "id": 10177,
+        "key": "mango_tree",
+        "name_de": "Mangobaum",
+        "name_en": "Mango Tree",
+        "name_token": "#dac_item_mango_tree",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "placeable"
+      },
+      "set_base": {
+        "description_token": "#dac_item_mango_tree_desc",
+        "id": 10177,
+        "key": "mango_tree",
+        "name_de": "Mangobaum",
+        "name_en": "Mango Tree",
+        "name_token": "#dac_item_mango_tree",
+        "set": "set_base",
+        "tier": 3,
+        "type": "placeable"
+      }
+    },
+    "10178": {
+      "set_balance": {
+        "description_token": "#dac_item_quelling_blade_desc",
+        "id": 10178,
+        "key": "quelling_blade",
+        "name_de": "Unterdrückende Klinge",
+        "name_en": "Quelling Blade",
+        "name_token": "#dac_item_quelling_blade",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_quelling_blade_desc",
+        "id": 10178,
+        "key": "quelling_blade",
+        "name_de": "Unterdrückende Klinge",
+        "name_en": "Quelling Blade",
+        "name_token": "#dac_item_quelling_blade",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_offensive"
+      }
+    },
+    "10200": {
+      "set_balance": {
+        "description_token": "#dac_item_headdress_rot1_desc",
+        "id": 10200,
+        "key": "headdress_rot1",
+        "name_de": "Kopfschmuck",
+        "name_en": "Headdress",
+        "name_token": "#dac_item_headdress_rot1",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_headdress_rot1_desc",
+        "id": 10200,
+        "key": "headdress_rot1",
+        "name_de": "Kopfschmuck",
+        "name_en": "Headdress",
+        "name_token": "#dac_item_headdress_rot1",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_defensive"
+      }
+    },
+    "10201": {
+      "set_balance": {
+        "description_token": "#dac_item_hood_of_defiance_rot1_desc",
+        "id": 10201,
+        "key": "hood_of_defiance_rot1",
+        "name_de": "Kapuze des Widerstands",
+        "name_en": "Hood of Defiance",
+        "name_token": "#dac_item_hood_of_defiance_rot1",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_hood_of_defiance_rot1_desc",
+        "id": 10201,
+        "key": "hood_of_defiance_rot1",
+        "name_de": "Kapuze des Widerstands",
+        "name_en": "Hood of Defiance",
+        "name_token": "#dac_item_hood_of_defiance_rot1",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_defensive"
+      }
+    },
+    "10202": {
+      "set_balance": {
+        "description_token": "#dac_item_vitality_booster_rot1_desc",
+        "id": 10202,
+        "key": "vitality_booster_rot1",
+        "name_de": "Lebensstein",
+        "name_en": "Vitality Booster",
+        "name_token": "#dac_item_vitality_booster_rot1",
+        "set": "set_balance",
+        "tier": 1,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_vitality_booster_rot1_desc",
+        "id": 10202,
+        "key": "vitality_booster_rot1",
+        "name_de": "Lebensstein",
+        "name_en": "Vitality Booster",
+        "name_token": "#dac_item_vitality_booster_rot1",
+        "set": "set_base",
+        "tier": 1,
+        "type": "equipment_defensive"
+      }
+    },
+    "10203": {
+      "set_balance": {
+        "description_token": "#dac_item_paladin_sword_desc",
+        "id": 10203,
+        "key": "paladin_sword",
+        "name_de": "Paladinschwert",
+        "name_en": "Paladin Sword",
+        "name_token": "#dac_item_paladin_sword",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_paladin_sword_desc",
+        "id": 10203,
+        "key": "paladin_sword",
+        "name_de": "Paladinschwert",
+        "name_en": "Paladin Sword",
+        "name_token": "#dac_item_paladin_sword",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_offensive"
+      }
+    },
+    "10204": {
+      "set_balance": {
+        "description_token": "#dac_item_poisoner_hat_desc",
+        "id": 10204,
+        "key": "poisoner_hat",
+        "name_de": "Kugel des Gifts",
+        "name_en": "Orb of Venom",
+        "name_token": "#dac_item_poisoner_hat",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_hat"
+      },
+      "set_base": {
+        "description_token": "#dac_item_poisoner_hat_desc",
+        "id": 10204,
+        "key": "poisoner_hat",
+        "name_de": "Kugel des Gifts",
+        "name_en": "Orb of Venom",
+        "name_token": "#dac_item_poisoner_hat",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_hat"
+      }
+    },
+    "10205": {
+      "set_balance": {
+        "description_token": "#dac_item_barricade_rot1_desc",
+        "id": 10205,
+        "key": "barricade_rot1",
+        "name_de": "Barrikade",
+        "name_en": "Barricade",
+        "name_token": "#dac_item_barricade_rot1",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "placeable"
+      },
+      "set_base": {
+        "description_token": "#dac_item_barricade_rot1_desc",
+        "id": 10205,
+        "key": "barricade_rot1",
+        "name_de": "Barrikade",
+        "name_en": "Barricade",
+        "name_token": "#dac_item_barricade_rot1",
+        "set": "set_base",
+        "tier": 2,
+        "type": "placeable"
+      }
+    },
+    "10206": {
+      "set_balance": {
+        "description_token": "#dac_item_heavens_halberd_desc",
+        "id": 10206,
+        "key": "heavens_halberd",
+        "name_de": "Hellebarde des Himmels",
+        "name_en": "Heaven's Halberd",
+        "name_token": "#dac_item_heavens_halberd",
+        "set": "set_balance",
+        "tier": 2,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_heavens_halberd_desc",
+        "id": 10206,
+        "key": "heavens_halberd",
+        "name_de": "Hellebarde des Himmels",
+        "name_en": "Heaven's Halberd",
+        "name_token": "#dac_item_heavens_halberd",
+        "set": "set_base",
+        "tier": 2,
+        "type": "equipment_support"
+      }
+    },
+    "10207": {
+      "set_balance": {
+        "description_token": "#dac_item_necronomicon_desc",
+        "id": 10207,
+        "key": "necronomicon",
+        "name_de": "Nekronomikon",
+        "name_en": "Necronomicon",
+        "name_token": "#dac_item_necronomicon",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_support"
+      },
+      "set_base": {
+        "description_token": "#dac_item_necronomicon_desc",
+        "id": 10207,
+        "key": "necronomicon",
+        "name_de": "Nekronomikon",
+        "name_en": "Necronomicon",
+        "name_token": "#dac_item_necronomicon",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_support"
+      }
+    },
+    "10208": {
+      "set_balance": {
+        "description_token": "#dac_item_swordsman_hat_desc",
+        "id": 10208,
+        "key": "swordsman_hat",
+        "name_de": "Piratenhut",
+        "name_en": "Pirate Hat",
+        "name_token": "#dac_item_swordsman_hat",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_hat"
+      },
+      "set_base": {
+        "description_token": "#dac_item_swordsman_hat_desc",
+        "id": 10208,
+        "key": "swordsman_hat",
+        "name_de": "Piratenhut",
+        "name_en": "Pirate Hat",
+        "name_token": "#dac_item_swordsman_hat",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_hat"
+      }
+    },
+    "10209": {
+      "set_balance": {
+        "description_token": "#dac_item_craggy_coat_desc",
+        "id": 10209,
+        "key": "craggy_coat",
+        "name_de": "Felsmantel",
+        "name_en": "Craggy Coat",
+        "name_token": "#dac_item_craggy_coat",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_craggy_coat_desc",
+        "id": 10209,
+        "key": "craggy_coat",
+        "name_de": "Felsmantel",
+        "name_en": "Craggy Coat",
+        "name_token": "#dac_item_craggy_coat",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_defensive"
+      }
+    },
+    "10210": {
+      "set_balance": {
+        "description_token": "#dac_item_witless_shako_desc",
+        "id": 10210,
+        "key": "witless_shako",
+        "name_de": "Verrückter Tschako",
+        "name_en": "Witless Shako",
+        "name_token": "#dac_item_witless_shako",
+        "set": "set_balance",
+        "tier": 3,
+        "type": "equipment_defensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_witless_shako_desc",
+        "id": 10210,
+        "key": "witless_shako",
+        "name_de": "Verrückter Tschako",
+        "name_en": "Witless Shako",
+        "name_token": "#dac_item_witless_shako",
+        "set": "set_base",
+        "tier": 3,
+        "type": "equipment_defensive"
+      }
+    },
+    "10211": {
+      "set_balance": {
+        "description_token": "#dac_item_maelstrom_rot1_desc",
+        "id": 10211,
+        "key": "maelstrom_rot1",
+        "name_de": "Mahlstrom",
+        "name_en": "Maelstrom",
+        "name_token": "#dac_item_maelstrom_rot1",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_maelstrom_rot1_desc",
+        "id": 10211,
+        "key": "maelstrom_rot1",
+        "name_de": "Mahlstrom",
+        "name_en": "Maelstrom",
+        "name_token": "#dac_item_maelstrom_rot1",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_offensive"
+      }
+    },
+    "10212": {
+      "set_balance": {
+        "description_token": "#dac_item_monkey_king_bar_desc",
+        "id": 10212,
+        "key": "monkey_king_bar",
+        "name_de": "Stab des Affenkönigs",
+        "name_en": "Monkey King Bar",
+        "name_token": "#dac_item_monkey_king_bar",
+        "set": "set_balance",
+        "tier": 4,
+        "type": "equipment_offensive"
+      },
+      "set_base": {
+        "description_token": "#dac_item_monkey_king_bar_desc",
+        "id": 10212,
+        "key": "monkey_king_bar",
+        "name_de": "Stab des Affenkönigs",
+        "name_en": "Monkey King Bar",
+        "name_token": "#dac_item_monkey_king_bar",
+        "set": "set_base",
+        "tier": 4,
+        "type": "equipment_offensive"
+      }
+    }
+  },
+  "keywords": {
+    "2": {
+      "id": 2,
+      "key": "Demon",
+      "name_de": "Dämon",
+      "name_en": "Demon",
+      "name_token": "#dac_synergy_Demon"
+    },
+    "3": {
+      "id": 3,
+      "key": "Dragon",
+      "name_de": "Drache",
+      "name_en": "Dragon",
+      "name_token": "#dac_synergy_Dragon"
+    },
+    "8": {
+      "id": 8,
+      "key": "Human",
+      "name_de": "Mensch",
+      "name_en": "Human",
+      "name_token": "#dac_synergy_Human"
+    },
+    "9": {
+      "id": 9,
+      "key": "Naga",
+      "name_de": "Schuppig",
+      "name_en": "Scaled",
+      "name_token": "#dac_synergy_Naga"
+    },
+    "12": {
+      "id": 12,
+      "key": "Troll",
+      "name_de": "Troll",
+      "name_en": "Troll",
+      "name_token": "#dac_synergy_Troll"
+    },
+    "13": {
+      "id": 13,
+      "key": "Undead",
+      "name_de": "Herzlos",
+      "name_en": "Heartless",
+      "name_token": "#dac_synergy_Undead"
+    },
+    "15": {
+      "id": 15,
+      "key": "Assassin",
+      "name_de": "Assassine",
+      "name_en": "Assassin",
+      "name_token": "#dac_synergy_Assassin"
+    },
+    "18": {
+      "id": 18,
+      "key": "Hunter",
+      "name_de": "Jäger",
+      "name_en": "Hunter",
+      "name_token": "#dac_synergy_Hunter"
+    },
+    "19": {
+      "id": 19,
+      "key": "Knight",
+      "name_de": "Ritter",
+      "name_en": "Knight",
+      "name_token": "#dac_synergy_Knight"
+    },
+    "20": {
+      "id": 20,
+      "key": "Mage",
+      "name_de": "Magier",
+      "name_en": "Mage",
+      "name_token": "#dac_synergy_Mage"
+    },
+    "24": {
+      "id": 24,
+      "key": "Warrior",
+      "name_de": "Krieger",
+      "name_en": "Warrior",
+      "name_token": "#dac_synergy_Warrior"
+    },
+    "26": {
+      "id": 26,
+      "key": "MegaAssassin",
+      "name_de": "Mega-Assassine",
+      "name_en": "Mega-Assassin",
+      "name_token": "#dac_synergy_MegaAssassin"
+    },
+    "28": {
+      "id": 28,
+      "key": "MegaElusive",
+      "name_de": "Megaleichtfüßig",
+      "name_en": "Mega-Elusive",
+      "name_token": "#dac_synergy_MegaElusive"
+    },
+    "29": {
+      "id": 29,
+      "key": "MegaWarlock",
+      "name_de": "Megahexenmeister",
+      "name_en": "Mega-Warlock",
+      "name_token": "#dac_synergy_MegaWarlock"
+    },
+    "31": {
+      "id": 31,
+      "key": "MegaTroll",
+      "name_de": "Megatroll",
+      "name_en": "Mega-Troll",
+      "name_token": "#dac_synergy_MegaTroll"
+    },
+    "32": {
+      "id": 32,
+      "key": "MegaDemon",
+      "name_de": "Megadämon",
+      "name_en": "Mega-Demon",
+      "name_token": "#dac_synergy_MegaDemon"
+    },
+    "33": {
+      "id": 33,
+      "key": "Primordial",
+      "name_de": "Elementar",
+      "name_en": "Primordial",
+      "name_token": "#dac_synergy_Primordial"
+    },
+    "34": {
+      "id": 34,
+      "key": "Brawny",
+      "name_de": "Stämmig",
+      "name_en": "Brawny",
+      "name_token": "#dac_synergy_Brawny"
+    },
+    "35": {
+      "id": 35,
+      "key": "Savage",
+      "name_de": "Wild",
+      "name_en": "Savage",
+      "name_token": "#dac_synergy_Savage"
+    },
+    "39": {
+      "id": 39,
+      "key": "Summoner",
+      "name_de": "Beschwörer",
+      "name_en": "Summoner",
+      "name_token": "#dac_synergy_Summoner"
+    },
+    "40": {
+      "id": 40,
+      "key": "SpiritBrother",
+      "name_de": "Geist",
+      "name_en": "Spirit",
+      "name_token": "#dac_synergy_SpiritBrother"
+    },
+    "42": {
+      "id": 42,
+      "key": "Fallen",
+      "name_de": "Gefallen",
+      "name_en": "Fallen",
+      "name_token": "#dac_synergy_Fallen"
+    },
+    "44": {
+      "id": 44,
+      "key": "Wild",
+      "name_de": "Schamane",
+      "name_en": "Shaman",
+      "name_token": "#dac_synergy_Wild"
+    },
+    "45": {
+      "id": 45,
+      "key": "Swordsman",
+      "name_de": "Schwertkämpfer",
+      "name_en": "Swordsman",
+      "name_token": "#dac_synergy_Swordsman"
+    },
+    "47": {
+      "id": 47,
+      "key": "Rogue",
+      "name_de": "Schurke",
+      "name_en": "Rogue",
+      "name_token": "#dac_synergy_Rogue"
+    },
+    "48": {
+      "id": 48,
+      "key": "Poisoner",
+      "name_de": "Giftmischer",
+      "name_en": "Poisoner",
+      "name_token": "#dac_synergy_Poisoner"
+    },
+    "49": {
+      "id": 49,
+      "key": "Magus",
+      "name_de": "Magus",
+      "name_en": "Magus",
+      "name_token": "#dac_synergy_Magus"
+    },
+    "50": {
+      "id": 50,
+      "key": "Champion",
+      "name_de": "Champion",
+      "name_en": "Champion",
+      "name_token": "#dac_synergy_Champion"
+    },
+    "52": {
+      "id": 52,
+      "key": "Brutal",
+      "name_de": "Barbar",
+      "name_en": "Brute",
+      "name_token": "#dac_synergy_Brutal"
+    },
+    "53": {
+      "id": 53,
+      "key": "Healer",
+      "name_de": "Heiler",
+      "name_en": "Healer",
+      "name_token": "#dac_synergy_Healer"
+    },
+    "54": {
+      "id": 54,
+      "key": "Vigilant",
+      "name_de": "Wachsam",
+      "name_en": "Vigilant",
+      "name_token": "#dac_synergy_Vigilant"
+    },
+    "55": {
+      "id": 55,
+      "key": "Void",
+      "name_de": "Leere",
+      "name_en": "Void",
+      "name_token": "#dac_synergy_Void"
+    }
+  },
+  "manifest": {
+    "active_set": null,
+    "field_status": "static",
+    "import_date": "2026-12-11",
+    "ranked_availability": null,
+    "schema_version": 1,
+    "sources": {
+      "community": {
+        "commit": "ed98e94031f406fac5753bc2f06e59ac7b180123",
+        "files": {
+          "frontend/public/items.json": "c34e7222e921d2c4946c44a487a52c78d4fa85378355caca4bef7a1564288fae",
+          "frontend/public/synergy_keyword_mappings.json": "3ab56282b4461cfcb657c0ae395ed5af4181241c364562b0fe2866f2fcdeba6c",
+          "frontend/public/underlords_heroes.json": "7f337d36bccf2f34f6d9c3286d969294cd1d1d9b5f2d9ebde1e376c5752eca4c"
+        },
+        "license": "README states MIT. No separate license file at this commit. Game data rights are not specified.",
+        "repository": "Johannes-T-E/dota-underlords_game-state-interface"
+      },
+      "steamtracking": {
+        "commit": "524394232a4ca296050e7873d31cc466335fcaba",
+        "files": {
+          "game/dac/panorama/localization/dac_english.txt": "b376274c07130b92f062f8e9e8783a9427d5b32d953af88be146c0c542f81384",
+          "game/dac/panorama/localization/dac_german.txt": "97829a2db6db57298ca504d9d1d4c814a1af4d50d759db9040d085e4903e60d5"
+        },
+        "license": "Archive of Valve game files. No redistribution license for the game text was identified.",
+        "repository": "SteamTracking/GameTracking-Underlords"
+      }
+    }
+  },
+  "units": {
+    "1": {
+      "draft_tier": 5,
+      "gold_cost": 5,
+      "id": 1,
+      "key": "axe",
+      "keyword_ids": [
+        34,
+        52
+      ],
+      "kind": "hero",
+      "name_de": "Axt",
+      "name_en": "Axe",
+      "name_token": "#dac_hero_name_axe"
+    },
+    "2": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 2,
+      "key": "enchantress",
+      "keyword_ids": [
+        44,
+        53
+      ],
+      "kind": "hero",
+      "name_de": "Verzauberin",
+      "name_en": "Enchantress",
+      "name_token": "#dac_hero_name_enchantress"
+    },
+    "4": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 4,
+      "key": "tusk",
+      "keyword_ids": [
+        35,
+        24
+      ],
+      "kind": "hero",
+      "name_de": "Stoßzahn",
+      "name_en": "Tusk",
+      "name_token": "#dac_hero_name_tusk"
+    },
+    "5": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 5,
+      "key": "drow_ranger",
+      "keyword_ids": [
+        13,
+        54,
+        18
+      ],
+      "kind": "hero",
+      "name_de": "Drow-Waldhüterin",
+      "name_en": "Drow Ranger",
+      "name_token": "#dac_hero_name_drow_ranger"
+    },
+    "6": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 6,
+      "key": "bounty_hunter",
+      "keyword_ids": [
+        47,
+        15
+      ],
+      "kind": "hero",
+      "name_de": "Kopfgeldjäger",
+      "name_en": "Bounty Hunter",
+      "name_token": "#dac_hero_name_bounty_hunter"
+    },
+    "8": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 8,
+      "key": "shadow_shaman",
+      "keyword_ids": [
+        12,
+        39
+      ],
+      "kind": "hero",
+      "name_de": "Schattenschamane",
+      "name_en": "Shadow Shaman",
+      "name_token": "#dac_hero_name_shadow_shaman"
+    },
+    "9": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 9,
+      "key": "bat_rider",
+      "keyword_ids": [
+        12,
+        19
+      ],
+      "kind": "hero",
+      "name_de": "Fledermausreiter",
+      "name_en": "Batrider",
+      "name_token": "#dac_hero_name_bat_rider"
+    },
+    "11": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 11,
+      "key": "antimage",
+      "keyword_ids": [
+        47,
+        18
+      ],
+      "kind": "hero",
+      "name_de": "Antimagier",
+      "name_en": "Anti-Mage",
+      "name_token": "#dac_hero_name_antimage"
+    },
+    "13": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 13,
+      "key": "crystal_maiden",
+      "keyword_ids": [
+        8,
+        20
+      ],
+      "kind": "hero",
+      "name_de": "Kristallmaid",
+      "name_en": "Crystal Maiden",
+      "name_token": "#dac_hero_name_crystal_maiden"
+    },
+    "14": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 14,
+      "key": "beastmaster",
+      "keyword_ids": [
+        34,
+        18,
+        44
+      ],
+      "kind": "hero",
+      "name_de": "Bestienmeister",
+      "name_en": "Beastmaster",
+      "name_token": "#dac_hero_name_beast_master"
+    },
+    "15": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 15,
+      "key": "juggernaut",
+      "keyword_ids": [
+        34,
+        45
+      ],
+      "kind": "hero",
+      "name_de": "Moloch",
+      "name_en": "Juggernaut",
+      "name_token": "#dac_hero_name_juggernaut"
+    },
+    "17": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 17,
+      "key": "queen_of_pain",
+      "keyword_ids": [
+        2,
+        15,
+        48
+      ],
+      "kind": "hero",
+      "name_de": "Königin der Pein",
+      "name_en": "Queen of Pain",
+      "name_token": "#dac_hero_name_queen_of_pain"
+    },
+    "18": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 18,
+      "key": "puck",
+      "keyword_ids": [
+        3,
+        20
+      ],
+      "kind": "hero",
+      "name_de": "Puck",
+      "name_en": "Puck",
+      "name_token": "#dac_hero_name_puck"
+    },
+    "20": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 20,
+      "key": "slardar",
+      "keyword_ids": [
+        9,
+        24
+      ],
+      "kind": "hero",
+      "name_de": "Slardar",
+      "name_en": "Slardar",
+      "name_token": "#dac_hero_name_slardar"
+    },
+    "21": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 21,
+      "key": "chaos_knight",
+      "keyword_ids": [
+        2,
+        19
+      ],
+      "kind": "hero",
+      "name_de": "Chaosritter",
+      "name_en": "Chaos Knight",
+      "name_token": "#dac_hero_name_chaos_knight"
+    },
+    "22": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 22,
+      "key": "treant_protector",
+      "keyword_ids": [
+        44,
+        53
+      ],
+      "kind": "hero",
+      "name_de": "Treant-Beschützer",
+      "name_en": "Treant Protector",
+      "name_token": "#dac_hero_name_treant_protector"
+    },
+    "24": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 24,
+      "key": "luna",
+      "keyword_ids": [
+        54,
+        19
+      ],
+      "kind": "hero",
+      "name_de": "Luna",
+      "name_en": "Luna",
+      "name_token": "#dac_hero_name_luna"
+    },
+    "25": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 25,
+      "key": "furion",
+      "keyword_ids": [
+        44,
+        39
+      ],
+      "kind": "hero",
+      "name_de": "Prophet der Natur",
+      "name_en": "Nature's Prophet",
+      "name_token": "#dac_hero_name_furion"
+    },
+    "26": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 26,
+      "key": "lycan",
+      "keyword_ids": [
+        8,
+        35,
+        39
+      ],
+      "kind": "hero",
+      "name_de": "Lykan",
+      "name_en": "Lycan",
+      "name_token": "#dac_hero_name_lycan"
+    },
+    "27": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 27,
+      "key": "venomancer",
+      "keyword_ids": [
+        9,
+        39,
+        48
+      ],
+      "kind": "hero",
+      "name_de": "Venomant",
+      "name_en": "Venomancer",
+      "name_token": "#dac_hero_name_venomancer"
+    },
+    "28": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 28,
+      "key": "omniknight",
+      "keyword_ids": [
+        8,
+        19,
+        53
+      ],
+      "kind": "hero",
+      "name_de": "Omniritter",
+      "name_en": "Omniknight",
+      "name_token": "#dac_hero_name_omniknight"
+    },
+    "30": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 30,
+      "key": "wind_ranger",
+      "keyword_ids": [
+        54,
+        18
+      ],
+      "kind": "hero",
+      "name_de": "Windhüterin",
+      "name_en": "Windranger",
+      "name_token": "#dac_hero_name_wind_ranger"
+    },
+    "31": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 31,
+      "key": "phantom_assassin",
+      "keyword_ids": [
+        15,
+        45
+      ],
+      "kind": "hero",
+      "name_de": "Phantomassassine",
+      "name_en": "Phantom Assassin",
+      "name_token": "#dac_hero_name_phantom_assassin"
+    },
+    "32": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 32,
+      "key": "abaddon",
+      "keyword_ids": [
+        42,
+        19
+      ],
+      "kind": "hero",
+      "name_de": "Abaddon",
+      "name_en": "Abaddon",
+      "name_token": "#dac_hero_name_abaddon"
+    },
+    "34": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 34,
+      "key": "slark",
+      "keyword_ids": [
+        9,
+        15
+      ],
+      "kind": "hero",
+      "name_de": "Slark",
+      "name_en": "Slark",
+      "name_token": "#dac_hero_name_slark"
+    },
+    "36": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 36,
+      "key": "terrorblade",
+      "keyword_ids": [
+        2,
+        18,
+        42
+      ],
+      "kind": "hero",
+      "name_de": "Terrorklinge",
+      "name_en": "Terrorblade",
+      "name_token": "#dac_hero_name_terrorblade"
+    },
+    "37": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 37,
+      "key": "viper",
+      "keyword_ids": [
+        3,
+        48
+      ],
+      "kind": "hero",
+      "name_de": "Viper",
+      "name_en": "Viper",
+      "name_token": "#dac_hero_name_viper"
+    },
+    "39": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 39,
+      "key": "lina",
+      "keyword_ids": [
+        8,
+        20
+      ],
+      "kind": "hero",
+      "name_de": "Lina",
+      "name_en": "Lina",
+      "name_token": "#dac_hero_name_lina"
+    },
+    "40": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 40,
+      "key": "doom",
+      "keyword_ids": [
+        2,
+        52
+      ],
+      "kind": "hero",
+      "name_de": "Verderben",
+      "name_en": "Doom",
+      "name_token": "#dac_hero_name_doom"
+    },
+    "41": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 41,
+      "key": "kunkka",
+      "keyword_ids": [
+        8,
+        24,
+        45
+      ],
+      "kind": "hero",
+      "name_de": "Kunkka",
+      "name_en": "Kunkka",
+      "name_token": "#dac_hero_name_kunkka"
+    },
+    "42": {
+      "draft_tier": 5,
+      "gold_cost": 5,
+      "id": 42,
+      "key": "troll_warlord",
+      "keyword_ids": [
+        12,
+        24
+      ],
+      "kind": "hero",
+      "name_de": "Trollkriegsherr",
+      "name_en": "Troll Warlord",
+      "name_token": "#dac_hero_name_troll_warlord"
+    },
+    "43": {
+      "draft_tier": 5,
+      "gold_cost": 5,
+      "id": 43,
+      "key": "keeper_of_the_light",
+      "keyword_ids": [
+        8,
+        20
+      ],
+      "kind": "hero",
+      "name_de": "Hüter des Lichts",
+      "name_en": "Keeper of the Light",
+      "name_token": "#dac_hero_name_keeper_of_the_light"
+    },
+    "45": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 45,
+      "key": "templar_assassin",
+      "keyword_ids": [
+        54,
+        55,
+        15
+      ],
+      "kind": "hero",
+      "name_de": "Templerassassine",
+      "name_en": "Templar Assassin",
+      "name_token": "#dac_hero_name_templar_assassin"
+    },
+    "46": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 46,
+      "key": "alchemist",
+      "keyword_ids": [
+        52,
+        47,
+        48
+      ],
+      "kind": "hero",
+      "name_de": "Alchemist",
+      "name_en": "Alchemist",
+      "name_token": "#dac_hero_name_alchemist"
+    },
+    "48": {
+      "draft_tier": 5,
+      "gold_cost": 5,
+      "id": 48,
+      "key": "medusa",
+      "keyword_ids": [
+        9,
+        18
+      ],
+      "kind": "hero",
+      "name_de": "Medusa",
+      "name_en": "Medusa",
+      "name_token": "#dac_hero_name_medusa"
+    },
+    "49": {
+      "draft_tier": 5,
+      "gold_cost": 5,
+      "id": 49,
+      "key": "dragon_knight",
+      "keyword_ids": [
+        8,
+        3,
+        19
+      ],
+      "kind": "hero",
+      "name_de": "Drachenritter",
+      "name_en": "Dragon Knight",
+      "name_token": "#dac_hero_name_dragon_knight"
+    },
+    "50": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 50,
+      "key": "lone_druid",
+      "keyword_ids": [
+        35,
+        44,
+        39
+      ],
+      "kind": "hero",
+      "name_de": "Einsamer Druide",
+      "name_en": "Lone Druid",
+      "name_token": "#dac_hero_name_lone_druid"
+    },
+    "52": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 52,
+      "key": "lich",
+      "keyword_ids": [
+        42,
+        20
+      ],
+      "kind": "hero",
+      "name_de": "Lich",
+      "name_en": "Lich",
+      "name_token": "#dac_hero_name_lich"
+    },
+    "53": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 53,
+      "key": "tidehunter",
+      "keyword_ids": [
+        9,
+        24
+      ],
+      "kind": "hero",
+      "name_de": "Gezeitenjäger",
+      "name_en": "Tidehunter",
+      "name_token": "#dac_hero_name_tide_hunter"
+    },
+    "81": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 81,
+      "key": "pudge",
+      "keyword_ids": [
+        13,
+        24
+      ],
+      "kind": "hero",
+      "name_de": "Pudge",
+      "name_en": "Pudge",
+      "name_token": "#dac_hero_name_pudge"
+    },
+    "86": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 86,
+      "key": "mirana",
+      "keyword_ids": [
+        54,
+        18
+      ],
+      "kind": "hero",
+      "name_de": "Mirana",
+      "name_en": "Mirana",
+      "name_token": "#dac_hero_name_mirana"
+    },
+    "96": {
+      "draft_tier": 5,
+      "gold_cost": 5,
+      "id": 96,
+      "key": "faceless_void",
+      "keyword_ids": [
+        55,
+        15
+      ],
+      "kind": "hero",
+      "name_de": "Gesichtslose Leere",
+      "name_en": "Faceless Void",
+      "name_token": "#dac_hero_name_faceless_void"
+    },
+    "97": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 97,
+      "key": "legion_commander",
+      "keyword_ids": [
+        8,
+        50
+      ],
+      "kind": "hero",
+      "name_de": "Legionskommandantin",
+      "name_en": "Legion Commander",
+      "name_token": "#dac_hero_name_legion_commander"
+    },
+    "109": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 109,
+      "key": "bristleback",
+      "keyword_ids": [
+        34,
+        35
+      ],
+      "kind": "hero",
+      "name_de": "Borstenrücken",
+      "name_en": "Bristleback",
+      "name_token": "#dac_hero_name_bristleback"
+    },
+    "110": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 110,
+      "key": "sven",
+      "keyword_ids": [
+        47,
+        19,
+        45
+      ],
+      "kind": "hero",
+      "name_de": "Sven",
+      "name_en": "Sven",
+      "name_token": "#dac_hero_name_sven"
+    },
+    "111": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 111,
+      "key": "magnus",
+      "keyword_ids": [
+        35,
+        44
+      ],
+      "kind": "hero",
+      "name_de": "Magnus",
+      "name_en": "Magnus",
+      "name_token": "#dac_hero_name_magnus"
+    },
+    "112": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 112,
+      "key": "dazzle",
+      "keyword_ids": [
+        12,
+        53,
+        48
+      ],
+      "kind": "hero",
+      "name_de": "Dazzle",
+      "name_en": "Dazzle",
+      "name_token": "#dac_hero_name_dazzle"
+    },
+    "113": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 113,
+      "key": "shadow_demon",
+      "keyword_ids": [
+        13,
+        2
+      ],
+      "kind": "hero",
+      "name_de": "Schattendämon",
+      "name_en": "Shadow Demon",
+      "name_token": "#dac_hero_name_shadow_demon"
+    },
+    "114": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 114,
+      "key": "life_stealer",
+      "keyword_ids": [
+        13,
+        52
+      ],
+      "kind": "hero",
+      "name_de": "Lebensräuber",
+      "name_en": "Lifestealer",
+      "name_token": "#dac_hero_name_life_stealer"
+    },
+    "117": {
+      "draft_tier": 1,
+      "gold_cost": 0,
+      "id": 117,
+      "key": "build_target_dummy",
+      "keyword_ids": [],
+      "kind": "placeable",
+      "localization_token": "dac_name_target_dummy",
+      "name_de": "Pappkamerad",
+      "name_en": "Target Buddy",
+      "name_token": "#dac_contraption_name_target_dummy"
+    },
+    "121": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 121,
+      "key": "storm_spirit",
+      "keyword_ids": [
+        20,
+        40
+      ],
+      "kind": "hero",
+      "name_de": "Sturmgeist",
+      "name_en": "Storm Spirit",
+      "name_token": "#dac_hero_name_storm_spirit"
+    },
+    "122": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 122,
+      "key": "ember_spirit",
+      "keyword_ids": [
+        15,
+        45,
+        40
+      ],
+      "kind": "hero",
+      "name_de": "Glutgeist",
+      "name_en": "Ember Spirit",
+      "name_token": "#dac_hero_name_ember_spirit"
+    },
+    "123": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 123,
+      "key": "earth_spirit",
+      "keyword_ids": [
+        24,
+        40
+      ],
+      "kind": "hero",
+      "name_de": "Erdgeist",
+      "name_en": "Earth Spirit",
+      "name_token": "#dac_hero_name_earth_spirit"
+    },
+    "124": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 124,
+      "key": "void_spirit",
+      "keyword_ids": [
+        55,
+        40
+      ],
+      "kind": "hero",
+      "name_de": "Leerengeist",
+      "name_en": "Void Spirit",
+      "name_token": "#dac_hero_name_void_spirit"
+    },
+    "125": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 125,
+      "key": "snapfire",
+      "keyword_ids": [
+        34,
+        3
+      ],
+      "kind": "hero",
+      "name_de": "Tante Knisterkeks",
+      "name_en": "Snapfire",
+      "name_token": "#dac_hero_name_snapfire"
+    },
+    "127": {
+      "draft_tier": 1,
+      "gold_cost": 0,
+      "id": 127,
+      "key": "build_mango_tree",
+      "keyword_ids": [],
+      "kind": "placeable",
+      "localization_token": "dac_name_mango_tree",
+      "name_de": "Mangobaum",
+      "name_en": "Mango Tree",
+      "name_token": "#dac_contraption_name_mango_tree"
+    },
+    "130": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 130,
+      "key": "death_prophet",
+      "keyword_ids": [
+        42,
+        13
+      ],
+      "kind": "hero",
+      "name_de": "Prophetin des Todes",
+      "name_en": "Death Prophet",
+      "name_token": "#dac_hero_name_death_prophet"
+    },
+    "131": {
+      "draft_tier": 1,
+      "gold_cost": 1,
+      "id": 131,
+      "key": "vengefulspirit",
+      "keyword_ids": [
+        42,
+        13
+      ],
+      "kind": "hero",
+      "name_de": "Rachsüchtiger Geist",
+      "name_en": "Vengeful Spirit",
+      "name_token": "#dac_hero_name_vengefulspirit"
+    },
+    "132": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 132,
+      "key": "meepo",
+      "keyword_ids": [
+        47,
+        39
+      ],
+      "kind": "hero",
+      "name_de": "Meepo",
+      "name_en": "Meepo",
+      "name_token": "#dac_hero_name_meepo"
+    },
+    "133": {
+      "draft_tier": 2,
+      "gold_cost": 2,
+      "id": 133,
+      "key": "spirit_breaker",
+      "keyword_ids": [
+        35,
+        52
+      ],
+      "kind": "hero",
+      "name_de": "Geistbrecher",
+      "name_en": "Spirit Breaker",
+      "name_token": "#dac_hero_name_spirit_breaker"
+    },
+    "134": {
+      "draft_tier": 3,
+      "gold_cost": 3,
+      "id": 134,
+      "key": "spectre",
+      "keyword_ids": [
+        55,
+        2
+      ],
+      "kind": "hero",
+      "name_de": "Schemen",
+      "name_en": "Spectre",
+      "name_token": "#dac_hero_name_spectre"
+    },
+    "135": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 135,
+      "key": "pangolier",
+      "keyword_ids": [
+        35,
+        45
+      ],
+      "kind": "hero",
+      "name_de": "Pangolier",
+      "name_en": "Pangolier",
+      "name_token": "#dac_hero_name_pangolier"
+    },
+    "136": {
+      "draft_tier": 4,
+      "gold_cost": 4,
+      "id": 136,
+      "key": "rubick",
+      "keyword_ids": [
+        20,
+        49
+      ],
+      "kind": "hero",
+      "name_de": "Rubick",
+      "name_en": "Rubick",
+      "name_token": "#dac_hero_name_rubick"
+    },
+    "137": {
+      "draft_tier": 5,
+      "gold_cost": 5,
+      "id": 137,
+      "key": "wraith_king",
+      "keyword_ids": [
+        42,
+        45
+      ],
+      "kind": "hero",
+      "name_de": "Geisterkönig",
+      "name_en": "Wraith King",
+      "name_token": "#dac_hero_name_wraith_king"
+    },
+    "143": {
+      "draft_tier": 1,
+      "gold_cost": 0,
+      "id": 143,
+      "key": "build_barricade",
+      "keyword_ids": [],
+      "kind": "placeable",
+      "localization_token": "dac_name_barricade",
+      "name_de": "Barrikade",
+      "name_en": "Barricade",
+      "name_token": "#dac_contraption_name_barricade"
+    },
+    "1001": {
+      "draft_tier": 5,
+      "gold_cost": 5,
+      "id": 1001,
+      "key": "annexis",
+      "keyword_ids": [
+        42,
+        45
+      ],
+      "kind": "hero",
+      "name_de": "Geisterkönig",
+      "name_en": "Wraith King",
+      "name_token": "#dac_hero_name_wraith_king"
+    },
+    "1002": {
+      "draft_tier": 5,
+      "gold_cost": 5,
+      "id": 1002,
+      "key": "jull",
+      "keyword_ids": [
+        42,
+        45
+      ],
+      "kind": "hero",
+      "name_de": "Geisterkönig",
+      "name_en": "Wraith King",
+      "name_token": "#dac_hero_name_wraith_king"
+    },
+    "1003": {
+      "draft_tier": 5,
+      "gold_cost": 5,
+      "id": 1003,
+      "key": "enno",
+      "keyword_ids": [
+        42,
+        45
+      ],
+      "kind": "hero",
+      "name_de": "Geisterkönig",
+      "name_en": "Wraith King",
+      "name_token": "#dac_hero_name_wraith_king"
+    },
+    "1004": {
+      "draft_tier": 5,
+      "gold_cost": 5,
+      "id": 1004,
+      "key": "hobgen",
+      "keyword_ids": [
+        42,
+        45
+      ],
+      "kind": "hero",
+      "name_de": "Geisterkönig",
+      "name_en": "Wraith King",
+      "name_token": "#dac_hero_name_wraith_king"
+    }
+  }
+}

@@ -51,7 +51,24 @@ Später kann per `--stats-db "C:\Pfad\underlords_stats.sqlite"` bewusst die best
 
 Raw-Logging ist verlustfrei für die empfangenen Body-Bytes, kein HTTP-Netzwerkdump. Base64 braucht etwa 33 % mehr Platz als die ursprünglichen Bytes; das parallele Normal-Log kommt dazu. Logs wachsen derzeit unbegrenzt; bei Bedarf archivieren und rotieren. Die App speichert Daten lokal, keine externen Dienste.
 
-## HTTP-API v1
+## Statischer Helden- und Item-Katalog
+
+`data/catalog/catalog.json` enthält auf GSI-IDs indizierte Einheiten, Itemvarianten und Allianzen mit deutschen und englischen Namen. Einheiten mit `kind: "placeable"` sind platzierte Objekte. Bei Items steht die jeweilige Variante unter `items[ID].set_base` bzw. `items[ID].set_balance`. Klingenpanzer (10124) hat dort beispielsweise Tier 3 bzw. Tier 2. `description_token` verweist auf den Item-Text der Quelle. Tooltips und Bilder sind im Katalog nicht enthalten.
+
+Der Katalog enthält statische Referenzdaten. Aktives Set und Ranked-Verfügbarkeit stehen auf `null`, bis sie im Spiel geprüft wurden. Der Abgleich mit der lokalen `data/stats.sqlite` deckte die beobachteten positiven Einheiten-IDs aus Board, Shop und Startangeboten sowie Item-IDs aus Inventar und Angeboten ab. Die SQLite-Datei wird für den Import nicht benötigt.
+
+Der Katalog ist beim normalen App-Start offline verfügbar. Der V1-Katalog aus `underlords_id_catalog.csv` ist weiterhin unter `/api/v1/catalog` erreichbar. Der statische Katalog wird über `GET /api/v2/catalog` ausgeliefert.
+
+Zum Reproduzieren aus diesem Ordner einmalig die in `catalog_sources.json` gepinnten Quellen abrufen oder lokal bereitstellen. Das Datum im Beispiel entspricht dem ausgelieferten Katalogstand.
+
+```powershell
+python import_catalog.py --download --import-date 2026-12-11
+python import_catalog.py --source-dir data/catalog-source --import-date 2026-12-11
+```
+
+Für den Offline-Import erwartet `--source-dir` die fünf Quelldateien unter ihren Dateinamen. Beide Wege prüfen SHA-256 und ersetzen die Katalogdatei erst nach erfolgreichem Import. Das eingebettete Manifest dokumentiert Importdatum, Quell-Commits, Dateihashes und Lizenzhinweise. Die Rohquellen liegen außerhalb der Versionsverwaltung. Das Community-Projekt nennt MIT im README, der SteamTracking-Bestand archiviert Valve-Spieldateien. [Community-Quelle](https://github.com/Johannes-T-E/dota-underlords_game-state-interface) · [SteamTracking](https://github.com/SteamTracking/GameTracking-Underlords)
+
+## HTTP-API
 
 | Methode | Pfad | Inhalt |
 |---|---|---|
@@ -59,6 +76,7 @@ Raw-Logging ist verlustfrei für die empfangenen Body-Bytes, kein HTTP-Netzwerkd
 | GET | /api/v1/health | Modus, Heartbeat, Fehler |
 | GET | /api/v1/state | Eigenes Board, Bank, Items, Allianzen, Shop, Spieler-Metriken |
 | GET | /api/v1/catalog | ID-Katalog nach Typ |
+| GET | /api/v2/catalog | Offline-Katalog mit Einheiten, Itemvarianten, Allianzen und Quellenmanifest |
 | GET | /api/v1/matches | Eigene aufgezeichnete Partien (Replay) |
 | GET | /api/v1/rounds?match=ID | Beobachtete Rundenergebnisse (Replay) |
 | GET | /api/v1/state?match=ID&round=8 | Snapshot vor Ergebniswechsel Runde 8 (Replay) |
