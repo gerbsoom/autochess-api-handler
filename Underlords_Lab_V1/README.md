@@ -120,7 +120,7 @@ Der Befehl ordnet jeder Marke das erste GSI-Paket mit Karten der betreffenden Ge
 
 Live öffnet sich die eigene Startauswahl beim ersten gültigen Angebot. Im Replay ist sie im Abschnitt **Startauswahl** abrufbar. Die Wellen bleiben im Dropdown verfügbar. Nach einem Reroll ohne gültiges Folgeangebot wartet die Anzeige auf das neue Angebot. Die Anker beider Wellen werden aus dem GSI-Mitschnitt übernommen. Ein eindeutig passendes Ankerpaar verbindet das beobachtete Fünferteam mit einer Option. Die Anzeige kennzeichnet diese Zuordnung als abgeleitet.
 
-Der Ergebnisraum verwendet die 43 statischen Helden mit Goldkosten 1–3. Für zwei verschiedene Anker ergibt das 14.190 Fünferteams mit erlaubten Wiederholungen und 10.660 ohne Wiederholungen. Beide Varianten sind hypothetisch und verzichten auf Allianzfilter. Die tatsächlichen Starterregeln und die Ziehungswahrscheinlichkeiten sind aus dem Mitschnitt nicht bestimmbar. Die API enthält zusätzlich mögliche Ergänzungen und bis zu drei Beispiele je Variante.
+Der Ergebnisraum verwendet die 43 statischen Helden mit Goldkosten 1–3. Für zwei verschiedene Anker ergibt das vor Allianzfiltern 14.190 Fünferteams mit erlaubten Wiederholungen und 10.660 ohne Wiederholungen. Das zusätzliche Allianzmodell und die historische Replay-Stichprobe werden separat angezeigt. Die Detailansicht zeigt wenige Beispiele und Anteile innerhalb des gleichgewichteten Modells. Die tatsächlichen Ziehungswahrscheinlichkeiten sind aus dem Mitschnitt nicht bestimmbar.
 
 ## HTTP-API
 

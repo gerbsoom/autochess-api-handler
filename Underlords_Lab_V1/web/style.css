@@ -24,4 +24,8 @@
 .starter-slots{display:flex;gap:5px;flex-wrap:wrap;list-style:none;padding:0;margin:8px 0}
 .starter-slots li{border:1px solid var(--edge);border-radius:5px;padding:2px 6px;font-size:12px}
 .starter-slots .starter-open{border-style:dashed;color:var(--muted)}
+.starter-detail{font-size:12px}
+.starter-detail summary{font-weight:500}
+.starter-share{display:grid;grid-template-columns:1fr minmax(30px,1fr) 4ch;align-items:center;gap:6px;margin:3px 0}
+.starter-share progress{width:100%;accent-color:var(--teal)}
 @media(max-width:700px){.starter-options{grid-template-columns:1fr}}

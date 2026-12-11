@@ -76,11 +76,17 @@ class Replay:
                 if observed.get("account_id") == self.account_id:
                     starter.observe_public(observed, received)
             pool = self.pool(db, mid, seq, ts)
+            historical_teams = [
+                json.loads(ids) for (ids,) in db.execute("""
+                    SELECT t.unit_ids FROM start_teams t JOIN matches m ON m.id=t.match_id
+                    WHERE m.own_account=? AND m.rowid < (SELECT rowid FROM matches WHERE id=?)
+                    ORDER BY m.rowid,t.slot""", (self.account_id, mid))
+            ]
         result=snapshot(self.catalog,public,private,
                         mode="replay",revision=seq,match_id=mid,observed_at=ts,
                         note="Letzter beobachteter eigener Zustand vor Ergebniswechsel; kein Kampf-Tick-Replay.")
         result["card_stack"] = stack.dto(public, pool, unavailable=private is None)
-        result["starter"] = starter.dto(closed=seq > START_MAX_SEQUENCE)
+        result["starter"] = starter.dto(closed=seq > START_MAX_SEQUENCE, historical_teams=historical_teams)
         result["selected_round"]=round_number
         if r:result["round_result"]={"result":r[1],"duration":r[2],"health_after":r[3],"result_seq":r[0]}
         return result

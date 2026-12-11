@@ -1,11 +1,48 @@
 """Observed Knockout starter history and a conditional combination space."""
 from collections import Counter
+from functools import lru_cache
 from itertools import combinations, combinations_with_replacement, islice
 from math import comb
 
 
 START_MAX_SEQUENCE = 25
 START_TEAM_SIZE = 5
+KNOWN_FIRST_TIER = {3: 2, 50: 1}
+
+
+@lru_cache(maxsize=256)
+def modeled_completions(pool, anchors, filters):
+    examples = []
+    counts = Counter()
+    total = distinct = 0
+    anchored = frozenset(anchors)
+    criteria = [(minimum, frozenset(members)) for minimum, members in filters]
+    for extra in combinations_with_replacement(pool, START_TEAM_SIZE - len(anchors)):
+        names = anchored.union(extra)
+        if any(len(names & members) < minimum for minimum, members in criteria):
+            continue
+        total += 1
+        distinct += len(names) == START_TEAM_SIZE
+        counts.update(set(extra))
+        if len(examples) < 3:
+            examples.append(sorted((*anchors, *extra)))
+    return {
+        "with_repeats": total, "without_repeats": distinct, "examples": examples,
+        "guaranteed_extra_ids": sorted(ident for ident, count in counts.items() if count == total),
+        "top_extra_ids": counts.most_common(5), "possible_extras": len(counts),
+    }
+
+
+def historical_completions(teams, anchors):
+    required = Counter(anchors)
+    compatible = Counter()
+    for team in teams:
+        if required <= Counter(team):
+            compatible[tuple(sorted(team))] += 1
+    return {
+        "sample": len(teams), "matches": compatible.total(), "distinct": len(compatible),
+        "examples": [{"ids": team, "count": count} for team, count in compatible.most_common(3)],
+    }
 
 
 def positive_pair(values):
@@ -91,7 +128,7 @@ class StarterStore:
             if team is not None:
                 self.team = (sequence, received_at, team)
 
-    def dto(self, closed=False):
+    def dto(self, closed=False, historical_teams=()):
         waves = []
         used_reroll = False
         pending = False
@@ -112,7 +149,8 @@ class StarterStore:
                     {"number": index, "anchors": [self.hero(ident) for ident in anchors],
                      "alliances": [{"id": ident, "name": self.keywords.get(ident, {}).get("name_de") or f"#{ident}"}
                                    for ident in keywords],
-                     "outcome_space": outcome_space(self.pool, anchors)}
+                     "outcome_space": self.space(anchors, keywords),
+                     "historical_teams": self.history(historical_teams, anchors)}
                     for index, (anchors, keywords) in enumerate(options, 1)
                 ],
             })
@@ -130,6 +168,15 @@ class StarterStore:
                 "option": matches[0] if len(matches) == 1 else None,
                 "status": "inferred" if len(matches) == 1 else "ambiguous" if matches else "unknown",
             }
+            if len(matches) == 1:
+                requirements = wave["options"][matches[0] - 1]["outcome_space"].get("alliance_model", {}).get("requirements", [])
+                selection["model_fit"] = {
+                    "outside_pool": sorted(set(team) - set(self.pool)),
+                    "has_duplicates": len(held) != START_TEAM_SIZE,
+                    "missing_alliances": [rule["id"] for rule in requirements if sum(
+                        rule["id"] in self.heroes.get(ident, {}).get("keyword_ids", ()) for ident in held
+                    ) < rule["minimum"]],
+                }
         status = "closed" if closed or selection is not None else "reroll_pending" if pending else "offered" if waves else "waiting"
         for wave in waves:
             del wave["signature"]
@@ -137,6 +184,34 @@ class StarterStore:
             "match_id": self.match_id, "status": status, "waves": waves,
             "awaiting_reroll_offer": pending, "selection": selection,
         }
+
+    def space(self, anchors, keywords):
+        space = outcome_space(self.pool, anchors)
+        if space["status"] != "hypothetical":
+            return space
+        requirements = [
+            {"id": ident, "minimum": KNOWN_FIRST_TIER.get(ident, 1),
+             "verified_threshold": ident in KNOWN_FIRST_TIER}
+            for ident in sorted(set(keywords)) if ident in self.keywords
+        ]
+        filters = tuple((rule["minimum"], tuple(
+            ident for ident in self.pool if rule["id"] in self.heroes[ident].get("keyword_ids", ())
+        )) for rule in requirements)
+        counts = modeled_completions(self.pool, anchors, filters)
+        space["alliance_model"] = {
+            **counts, "requirements": requirements,
+            "guaranteed_heroes": [self.hero(ident) for ident in counts["guaranteed_extra_ids"]],
+            "top_heroes": [{"hero": self.hero(ident), "count": count}
+                           for ident, count in counts["top_extra_ids"]],
+            "example_teams": [[self.hero(ident)["name"] for ident in team] for team in counts["examples"]],
+        }
+        return space
+
+    def history(self, teams, anchors):
+        history = historical_completions(teams, anchors)
+        history["examples"] = [{"team": [self.hero(ident)["name"] for ident in example["ids"]],
+                                "count": example["count"]} for example in history["examples"]]
+        return history
 
     def hero(self, ident):
         hero = self.heroes.get(ident, {})

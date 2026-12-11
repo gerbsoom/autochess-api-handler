@@ -89,7 +89,7 @@ function renderStarterWave() {
   options.replaceChildren();
   $("starter-note").textContent = starter.awaiting_reroll_offer ? "Die Angebote nach dem Reroll fehlen im Mitschnitt." : "Kein Startangebot erfasst.";
  } else {
-  $("starter-note").textContent = "Kandidatenraum aus Tier 1–3 ohne Allianzfilter. Die Anker sind beobachtet. Die drei übrigen Plätze sind im Angebot unbekannt.";
+  $("starter-note").textContent = "Die Anker sind beobachtet. Gestrichelte Plätze stehen für mögliche Ergänzungen aus Tier 1–3.";
   options.replaceChildren(...wave.options.map(option => {
    const card = el("article", "starter-option");
    const chosen = starter.selection?.wave === wave.number && starter.selection?.option === option.number;
@@ -97,19 +97,54 @@ function renderStarterWave() {
     el("p", "starter-alliance", option.alliances.map(alliance => alliance.name).join(" · ")));
    const slots = el("ol", "starter-slots");
    for (const anchor of option.anchors) slots.append(el("li", "starter-anchor", anchor.name));
-   for (let i = 0; i < 3; i++) slots.append(el("li", "starter-open", "Unbekannt"));
    const space = option.outcome_space;
+   const model = space.alliance_model;
+   const fixed = model?.guaranteed_heroes || [];
+   for (const hero of fixed) slots.append(el("li", "starter-open", hero.name + " · Modell"));
+   for (let i = fixed.length; i < 3; i++) slots.append(el("li", "starter-open", "Offen"));
    card.append(slots, el("p", "stack-note", space.status === "hypothetical" ?
-    numberDe.format(space.with_repeats.count) + " mit Wiederholung · " +
-    numberDe.format(space.without_repeats.count) + " ohne Wiederholung" : "Kandidatenraum unbekannt"));
+    numberDe.format(space.with_repeats.count) + " vor Allianzfilter · " +
+    numberDe.format(model.with_repeats) + " im Allianzmodell" : "Kandidatenraum unbekannt"));
+   const history = option.historical_teams;
+   if (history.sample) card.append(el("p", "stack-note", history.matches + " von " + history.sample + " früheren Teams mit diesem Ankerpaar · " + history.distinct + " verschiedene Kombinationen"));
+   if (model || history.sample) {
+    const detail = el("details", "starter-detail");
+    detail.append(el("summary", "", "Modell und Stichprobe"));
+    if (model) {
+    detail.append(
+     el("p", "stack-note", numberDe.format(model.without_repeats) + " im Allianzmodell ohne Wiederholungen · " + model.possible_extras + " mögliche Ergänzungen"));
+    if (model.requirements.some(rule => !rule.verified_threshold)) {
+     detail.append(el("p", "stack-note", "Für unbestätigte Allianzschwellen gilt im Modell ein Mitglied als Mindestbedingung."));
+    }
+    if (model.top_heroes.length) {
+     detail.append(el("p", "stack-note", "Anteil an Modellkombinationen bei Gleichgewichtung"));
+     for (const {hero, count} of model.top_heroes) {
+      const share = el("div", "starter-share");
+      const meter = el("progress");
+      meter.value = count;
+      meter.max = model.with_repeats;
+      const percent = new Intl.NumberFormat("de-DE", {style:"percent", maximumFractionDigits:1}).format(count / model.with_repeats);
+      meter.setAttribute("aria-label", hero.name + " " + percent);
+      share.append(el("span", "", hero.name), meter, el("span", "", percent));
+      detail.append(share);
+     }
+    }
+    for (const example of model.example_teams) detail.append(el("p", "stack-note", "Modell · " + example.join(", ")));
+    }
+    for (const example of history.examples) detail.append(el("p", "stack-note", "Beobachtet ×" + example.count + " · " + example.team.join(", ")));
+    card.append(detail);
+   }
    return card;
   }));
  }
  const selection = starter.selection;
+ const fit = selection?.model_fit;
+ const fitText = fit ? (fit.outside_pool.length || fit.has_duplicates || fit.missing_alliances.length ?
+  " · Abweichung vom Modell ohne Wiederholungen" : " · Im Modell ohne Wiederholungen") : "";
  $("starter-team").textContent = selection ?
   "Beobachtetes Startteam · SEQ " + selection.sequence + " · " + selection.team.map(hero => hero.name).join(", ") +
    (selection.status === "inferred" ? " · Welle " + selection.wave + ", Option " + selection.option + " abgeleitet"
-    : selection.status === "ambiguous" ? " · Mehrere Ankerpaare passen" : " · Auswahl unbekannt") : "";
+    : selection.status === "ambiguous" ? " · Mehrere Ankerpaare passen" : " · Auswahl unbekannt") + fitText : "";
 }
 $("starter-wave").addEventListener("change", renderStarterWave);
 const formatMs = n => n == null ? "—" : n < 1000 ? Math.round(n) + " ms" : (n / 1000).toFixed(1) + " s";

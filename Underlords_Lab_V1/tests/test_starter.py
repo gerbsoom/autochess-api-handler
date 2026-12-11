@@ -59,6 +59,10 @@ class StarterTests(unittest.TestCase):
             space = state["waves"][0]["options"][0]["outcome_space"]
             self.assertEqual((space["with_repeats"]["count"], space["without_repeats"]["count"]), (14190, 10660))
             self.assertEqual(len(space["with_repeats"]["examples"]), 3)
+            dragon = space["alliance_model"]
+            self.assertLess(dragon["with_repeats"], 14190)
+            self.assertEqual(dragon["requirements"][0], {"id": 3, "minimum": 2, "verified_threshold": True})
+            self.assertEqual(state["selection"]["model_fit"]["missing_alliances"], [])
 
             peer = {**before, "player_slot": 2, "account_id": 8}
             foreign = {**private[1], "sequence_number": 12, "player_slot": 2}
@@ -111,3 +115,12 @@ class StarterTests(unittest.TestCase):
         self.assertEqual(starter["status"], "closed")
         self.assertEqual(len(starter["waves"]), 1)
         self.assertEqual(starter["selection"]["status"], "inferred")
+        self.assertEqual(starter["waves"][0]["options"][0]["historical_teams"]["sample"], 0)
+
+    def test_historical_sample_counts_canonical_teams_and_respects_duplicate_anchors(self):
+        state = self.recorded["private_states"][2]
+        self.store.observe_private(state, None)
+        history = ((14, 25, 30, 36, 5), (5, 36, 25, 14, 30), (8, 6, 9, 20, 32))
+        option = self.store.dto(historical_teams=history)["waves"][0]["options"][1]
+        self.assertEqual((option["historical_teams"]["sample"], option["historical_teams"]["matches"],
+                          option["historical_teams"]["distinct"]), (3, 2, 1))
