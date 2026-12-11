@@ -6,7 +6,7 @@ import unittest
 
 from app import Application
 from starter import StarterStore
-from state_model import Catalog
+from state_model import Catalog, LiveState
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,6 +49,7 @@ class StarterTests(unittest.TestCase):
             before = {**board, "sequence_number": 6, "units": []}
             push({"public_player_state": before}, {"private_player_state": {**private[0], "player_slot": 1}})
             self.assertEqual(starter()["waves"], [])
+
             push(*({"private_player_state": {**state, "player_slot": 1}} for state in private[1:]))
             self.assertEqual(starter()["status"], "offered")
             push({"public_player_state": board})
@@ -68,6 +69,27 @@ class StarterTests(unittest.TestCase):
             foreign = {**private[1], "sequence_number": 12, "player_slot": 2}
             push({"public_player_state": peer}, {"private_player_state": foreign})
             self.assertEqual(starter()["waves"], [])
+
+    def test_advancing_own_start_does_not_reset_when_peer_identity_changes(self):
+        state = LiveState(Catalog(), 7)
+        original = {**self.recorded["private_states"][1], "player_slot": 1}
+        after = {**self.recorded["private_states"][2], "player_slot": 1}
+        public = {**public_start(self.recorded["public_start_team"]), "units": [], "sequence_number": 9}
+        peer = {**public, "player_slot": 2, "account_id": 8}
+
+        def packet(own, other, *private):
+            return {"block": [{"data": [{"public_player_state": own}, {"public_player_state": other},
+                                        *({"private_player_state": p} for p in private)]}]}
+
+        state.accept(packet(public, peer, original), None)
+        match = state.starter_state()["match_id"]
+        mixed = state.accept(packet(public, peer, original, {**after, "player_slot": 2}), None)
+        self.assertIsNone(mixed["session_id"])
+        state.accept(packet({**public, "sequence_number": 10},
+                            {**peer, "account_id": 9, "sequence_number": 10}, original, after), None)
+        dto = state.starter_state()
+        self.assertEqual(dto["match_id"], match)
+        self.assertEqual([wave["sequence"] for wave in dto["waves"]], [9, 10])
 
     def test_pending_reroll_and_identical_fresh_offer(self):
         original = self.recorded["private_states"][1]

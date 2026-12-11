@@ -144,6 +144,8 @@ class Debugger:
         public = [d["public_player_state"] for d in data if "public_player_state" in d]
         private = [d["private_player_state"] for d in data if "private_player_state" in d]
         slots = {s.get("player_slot") for s in private} - {None}
+        if len(slots) > 1:
+            return self.metadata(received_at, [{"kind": "mixed_private_slots"}], quiet, unassigned=True)
         slot = next(iter(slots)) if len(slots) == 1 else self.slot
         roster = {}
         for s in sorted(public, key=seq):
@@ -158,10 +160,21 @@ class Debugger:
                       and seq(s) <= 64 for s in public)
         old = self.previous.get("public", {})
         terminal = old.get("final_place", 0) > 0 or old.get("health") == 0
+        previous_private = self.previous.get("private")
+        continuing_start = (
+            slot == self.slot and not terminal and initial and previous_private is not None
+            and bool(old.get("account_id")) and private
+            and max(seq(s) for s in private) > seq(previous_private)
+            and any(s.get("player_slot") == slot and s.get("account_id") == old["account_id"]
+                    and seq(old) < seq(s) <= 64 for s in public)
+        )
         # A low sequence alone is NOT a reset: old snapshots are retransmitted.
         events = []
         if self.session_id is None and slot is not None:
             events.append(self.reset(slot, roster, "first_observation"))
+        elif continuing_start:
+            # A late opponent identity can update the roster while our own start advances.
+            pass
         elif slot is not None and (first or initial) and (conflicts >= 1 or slot != self.slot):
             events.append(self.reset(slot, roster, "new_lobby_and_start"))
         elif first and initial and terminal and any(
