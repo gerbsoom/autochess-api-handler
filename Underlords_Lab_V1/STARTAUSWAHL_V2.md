@@ -26,3 +26,7 @@ Die vorhandenen SQL-Views bleiben für die Auswertung hilfreich. `start_offer_wa
 5. Replay zählt kanonische Fünferteams mit dem jeweiligen Ankerpaar aus früheren Partien der Replay-Datenbank. Es weist Stichprobengröße, passende Beobachtungen und die Zahl verschiedener Teams separat aus. Bei der Prüfung der fünf ausgewählten eigenen Teams lagen alle im Modell ohne Wiederholungen. Für ein Ankerpaar gab es zwei Treffer in 32 früheren Teams. Andere Paare waren bei den vorhandenen Stichprobengrößen seltener oder unbeobachtet. Die Teams belegen keine Häufigkeit der angebotenen Optionen.
 
 Die Startauswahl kann mit dem Mitschnitt implementiert und geprüft werden. Der Katalog ist der statische Ausgangspunkt. Für engere Aussagen zum tatsächlich generierten Ergebnisraum fehlen Belege zur Auswahlregel des Spiels.
+
+## Item-Ansicht
+
+Die eigene offene Item-Auswahl, die Angebotsgeschichte mit Reroll-Flag und das aus dem Board gelesene Inventar stehen in einer Ansicht. Auseinanderlaufende statische Tiers werden als Katalogvarianten angezeigt. Die Item-ID und der Verfügbarkeitsstatus stammen aus GSI.

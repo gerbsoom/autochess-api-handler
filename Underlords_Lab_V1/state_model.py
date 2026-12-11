@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 from card_stack import CardStackStore
 from import_catalog import CATALOG_PATH
+from item_rewards import ItemRewards
 from starter import START_MAX_SEQUENCE, StarterStore
 from underlords_gsi_debug import Debugger
 
@@ -27,6 +28,7 @@ class Catalog:
         static = json.loads(CATALOG_PATH.read_bytes())
         self.heroes = {int(ident): row for ident, row in static["units"].items() if row["kind"] == "hero"}
         self.keywords = {int(ident): row for ident, row in static["keywords"].items()}
+        self.items = static["items"]
     def get(self, kind, ident):
         return self.rows.get(kind, {}).get(ident, {"id":ident,"name":f"#{ident}","tier":None,"status":"unbekannt"})
 
@@ -79,6 +81,7 @@ class LiveState:
         self.revision=0;self.current=snapshot(catalog,mode="live",revision=0)
         self.stack = CardStackStore(catalog.heroes)
         self.starter = StarterStore(catalog.heroes, catalog.keywords)
+        self.rewards = ItemRewards(catalog)
         self.stack_public = None
 
     def card_stack(self):
@@ -91,6 +94,11 @@ class LiveState:
             return StarterStore(self.catalog.heroes, self.catalog.keywords).dto()
         return self.starter.dto(closed=self.stack_public["sequence_number"] > START_MAX_SEQUENCE)
 
+    def item_rewards(self):
+        if self.stack_public is None:
+            return {"current": None, "history": []}
+        return self.rewards.dto(self.stack_public["sequence_number"])
+
     def accept(self,packet,at):
         meta=self.debugger.on_packet(packet,at,quiet=True)
         session_id = meta["session_id"]
@@ -100,9 +108,11 @@ class LiveState:
         if self.stack.match_id != session_id:
             self.stack = CardStackStore(self.catalog.heroes, session_id)
             self.starter = StarterStore(self.catalog.heroes, self.catalog.keywords, session_id)
+            self.rewards = ItemRewards(self.catalog)
         for private_state in self.debugger.new_private:
             self.stack.observe(private_state, at)
             self.starter.observe_private(private_state, at)
+            self.rewards.observe(private_state)
         for public_state in self.debugger.new_public:
             if public_state.get("account_id") == self.account_id:
                 self.starter.observe_public(public_state, at)

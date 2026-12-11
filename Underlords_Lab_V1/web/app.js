@@ -44,6 +44,7 @@ function render(state){const p=state.player;
  $("items").replaceChildren(...items.map(i=>{const n=el("div","item");const owner=allunits.find(u=>u.entindex===i.assigned_entindex);n.append(el("span","",i.name),el("small","",owner?short(owner.name):i.assigned_entindex!=null?"Entität #"+i.assigned_entindex:"Nicht zugewiesen"));return n}));if(!items.length)blank($("items"),"Keine Items erfasst");
  renderCardStack(state);
  renderStarter(state);
+ renderRewards(state);
  $("sequence").textContent="SEQ "+value(p?.sequence_number)+" · REV "+value(state.revision);
  $("status-note").textContent=state.observed_at?"Zeitstempel UTC: "+state.observed_at: "Kein Empfangszeitstempel im Snapshot verfügbar.";
 }
@@ -147,6 +148,36 @@ function renderStarterWave() {
     : selection.status === "ambiguous" ? " · Mehrere Ankerpaare passen" : " · Auswahl unbekannt") + fitText : "";
 }
 $("starter-wave").addEventListener("change", renderStarterWave);
+let rewardsKey;
+function renderRewards(state) {
+ const rewards = state.item_rewards;
+ const key = JSON.stringify(rewards);
+ if (key === rewardsKey) return;
+ rewardsKey = key;
+ const current = $("reward-current");
+ const history = $("reward-history");
+ const waves = (rewards?.history || []).flat().filter(wave => wave.sequence !== rewards.current?.sequence);
+ const typeLabels = {equipment_offensive:"Angriff", equipment_defensive:"Verteidigung", equipment_support:"Unterstützung", placeable:"Platzierbar"};
+ if (rewards?.current) {
+  const rows = rewards.current.choices.map(item => {
+   const row = el("div", "item reward-choice");
+   const details = [...new Set(item.variants.map(variant =>
+    "T" + variant.tier + " · " + (typeLabels[variant.type] || variant.type)))].join(" / ");
+   const label = el("span", "", item.name);
+   if (details) label.append(el("small", "stack-detail", details));
+   row.append(label, el("small", "", item.available === true ? "Verfügbar" :
+    item.available === false ? "Nicht verfügbar" : "Status unbekannt"));
+   return row;
+  });
+  current.replaceChildren(...rows);
+ } else {
+  blank(current, "Kein aktuelles Angebot bestätigt");
+ }
+ $("reward-history-panel").hidden = !waves.length;
+ history.replaceChildren(...waves.reverse().map(wave =>
+  el("p", "stack-note", "Angebot " + wave.reward_id + " · Welle " + wave.wave + (wave.reroll_flag ? " · Reroll-Flag" : "") +
+   " · " + wave.choices.map(item => item.name).join(", "))));
+}
 const formatMs = n => n == null ? "—" : n < 1000 ? Math.round(n) + " ms" : (n / 1000).toFixed(1) + " s";
 let stackEntries = [], stackKey, shopStale = false;
 function renderStackEntries() {
@@ -248,7 +279,7 @@ async function replayRender(){const token=++requestEpoch;try{const q=new URLSear
 async function matchChanged(){selectedMatch=$("match").value;const token=++requestEpoch;try{const rounds=await get("/api/v1/rounds?"+new URLSearchParams({match:selectedMatch}));if(token!==requestEpoch)return;$("round").replaceChildren(...rounds.map(r=>{const op=el("option","",r.round+" – "+(resultNames[r.result]||r.result));op.value=r.round;return op}));if(rounds.length){$("round").value=rounds[rounds.length-1].round;selectedRound=$("round").value}else selectedRound=null;await replayRender()}catch(e){if(token===requestEpoch)failure(e)}}
 async function setupReplay(){ $("replay-controls").hidden=false;const matches=await get("/api/v1/matches");if(!matches.length){render({mode:"replay",revision:0,player:null,note:"Keine Partien in dieser Datenbank für den Account"});connection("Keine Partien","replay");return}
  $("match").replaceChildren(...matches.map((m,i)=>{const o=el("option","",(m.player||"Match")+" · "+value(m.wins)+":"+value(m.losses)+(m.place?" · Platz "+m.place:"")+" (#"+(i+1)+")");o.value=m.id;return o}));$("match").addEventListener("change",matchChanged);$("round").addEventListener("change",()=>{selectedRound=$("round").value;replayRender()});await matchChanged()}
-async function poll(){try{const started=performance.now();const state=await get("/api/v1/state");const apiMs=performance.now()-started;const h=state.capture_health;lastLiveState=state;if(state.revision!==revision){revision=state.revision;render(state)}renderCardStack(state,h,apiMs);renderStarter(state);success();const age=h.last_heartbeat?Math.max(0,(Date.now()-Date.parse(h.last_heartbeat))/1000):null;connection(age===null?"Warte auf GSI":age>15?"Heartbeat "+Math.round(age)+" s alt":"Live · "+h.packets+" Pakete",age===null||age>15?"replay":"live");
+async function poll(){try{const started=performance.now();const state=await get("/api/v1/state");const apiMs=performance.now()-started;const h=state.capture_health;lastLiveState=state;if(state.revision!==revision){revision=state.revision;render(state)}renderCardStack(state,h,apiMs);renderStarter(state);renderRewards(state);success();const age=h.last_heartbeat?Math.max(0,(Date.now()-Date.parse(h.last_heartbeat))/1000):null;connection(age===null?"Warte auf GSI":age>15?"Heartbeat "+Math.round(age)+" s alt":"Live · "+h.packets+" Pakete",age===null||age>15?"replay":"live");
  $("status-note").textContent=(h.last_heartbeat?"Letzter Heartbeat: "+h.last_heartbeat:"Noch kein Paket")+" · "+h.invalid+" ungültig · "+h.errors+" Fehler"+(h.last_error?" · "+h.last_error:"")+(h.stats_enabled?" · SQLite aktiv":" · SQLite optional");
 }catch(e){if(lastLiveState)renderCardStack(lastLiveState,lastLiveState.capture_health,null,true);failure(e)}finally{setTimeout(poll,LIVE_POLL_MS)}}
 async function setup(){try{const h=await get("/api/v1/health");if(h.mode==="replay")await setupReplay();else await poll()}catch(e){failure(e);setTimeout(setup,1000)}}

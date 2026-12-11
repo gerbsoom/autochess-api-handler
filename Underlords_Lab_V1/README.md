@@ -133,6 +133,7 @@ Der Ergebnisraum verwendet die 43 statischen Helden mit Goldkosten 1–3. Für z
 | GET | /api/v2/catalog | Offline-Katalog mit Einheiten, Itemvarianten, Allianzen und Quellenmanifest |
 | GET | /api/v2/card-stack | Shop-Slots, beobachtete Sichtungen, eigene Einheiten und Replay-Poolmodell. Im Replay optional `match` und `round` |
 | GET | /api/v2/starter | Eigene Startangebote und Reroll-Historie, beobachtetes Fünferteam und hypothetische Kandidatenräume. Im Replay optional `match` und `round` |
+| GET | /api/v2/item-rewards | Eigene Item-Angebote samt Verfügbarkeit, Katalogvarianten und Angebotswellen. Im Replay optional `match` und `round` |
 | GET | /api/v1/matches | Eigene aufgezeichnete Partien (Replay) |
 | GET | /api/v1/rounds?match=ID | Beobachtete Rundenergebnisse (Replay) |
 | GET | /api/v1/state?match=ID&round=8 | Snapshot vor Ergebniswechsel Runde 8 (Replay) |
@@ -148,3 +149,5 @@ python -m unittest discover -s tests -v
 Die Tests decken unter anderem Raw-Logging, REST, Replay und den Karten-Stack ab. Die Shop-Tests prüfen wiederholte oder verspätete Snapshots, doppelte Karten, Matchwechsel und das Replay-Poolmodell bei fehlenden oder widersprüchlichen Beobachtungen.
 
 Datenbefund, Replay-Fixture und offene Annahmen zur Startauswahl stehen im [V2-Plan](STARTAUSWAHL_V2.md).
+
+**Item-Ansicht.** Das Dashboard zeigt die Wahl aus `oldest_unclaimed_reward` in GSI-Reihenfolge. Ältere Wellen und beobachtete Reroll-Flags sind in der Historie sichtbar. Unterschiedliche Katalog-Tiers erscheinen als Varianten. Das Inventar darunter zeigt erworbene Items und ihren Träger, soweit die Zuordnung vorliegt.

@@ -4,6 +4,7 @@ import sqlite3
 from contextlib import closing
 from pathlib import Path
 from card_stack import CardStackStore, ReplayPool
+from item_rewards import ItemRewards
 from starter import START_MAX_SEQUENCE, StarterStore
 from state_model import snapshot
 
@@ -55,6 +56,7 @@ class Replay:
             public = json.loads(body)
             stack = CardStackStore(self.catalog.heroes, mid)
             starter = StarterStore(self.catalog.heroes, self.catalog.keywords, mid)
+            rewards = ItemRewards(self.catalog)
             private = None
             for private_seq, payload, received, paired in db.execute("""
                 SELECT p.seq,p.payload,p.received_at_utc,b.payload FROM snapshots p
@@ -63,6 +65,7 @@ class Replay:
                 observed = json.loads(payload)
                 stack.observe(observed, received)
                 starter.observe_private(observed, received)
+                rewards.observe(observed)
                 if paired:
                     board = json.loads(paired)
                     if board.get("account_id") == self.account_id:
@@ -87,6 +90,7 @@ class Replay:
                         note="Letzter beobachteter eigener Zustand vor Ergebniswechsel; kein Kampf-Tick-Replay.")
         result["card_stack"] = stack.dto(public, pool, unavailable=private is None)
         result["starter"] = starter.dto(closed=seq > START_MAX_SEQUENCE, historical_teams=historical_teams)
+        result["item_rewards"] = rewards.dto(seq)
         result["selected_round"]=round_number
         if r:result["round_result"]={"result":r[1],"duration":r[2],"health_after":r[3],"result_seq":r[0]}
         return result

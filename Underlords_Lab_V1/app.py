@@ -37,11 +37,13 @@ class Application:
             if path=="/api/v1/rounds":
                 if not self.replay:return response(409,{"error":"Nur im Replay-Modus"})
                 return response(200,self.replay.rounds(query.get("match","")))
-            projection = {"/api/v2/card-stack": "card_stack", "/api/v2/starter": "starter"}.get(path)
+            projection = {"/api/v2/card-stack": "card_stack", "/api/v2/starter": "starter",
+                          "/api/v2/item-rewards": "item_rewards"}.get(path)
             if path == "/api/v1/state" or projection:
                 if self.capture:
                     state = {**self.capture.live.current, "card_stack": self.capture.live.card_stack(),
-                             "capture_health": self.capture.health(), "starter": self.capture.live.starter_state()}
+                             "capture_health": self.capture.health(), "starter": self.capture.live.starter_state(),
+                             "item_rewards": self.capture.live.item_rewards()}
                 else:
                     mid=query.get("match")
                     if not mid:
