@@ -151,3 +151,5 @@ Die Tests decken unter anderem Raw-Logging, REST, Replay und den Karten-Stack ab
 Datenbefund, Replay-Fixture und offene Annahmen zur Startauswahl stehen im [V2-Plan](STARTAUSWAHL_V2.md).
 
 **Item-Ansicht.** Das Dashboard zeigt die Wahl aus `oldest_unclaimed_reward` in GSI-Reihenfolge. Ältere Wellen und beobachtete Reroll-Flags sind in der Historie sichtbar. Unterschiedliche Katalog-Tiers erscheinen als Varianten. Das Inventar darunter zeigt erworbene Items und ihren Träger, soweit die Zuordnung vorliegt.
+
+**Merge-Ansicht.** Jede Shopkarte kann ein Merge-Ziel mit Quelle anzeigen. GSI-Vorschauen haben Vorrang. Bei fehlenden Flags kann das Knockout-Modell mit synchronem eigenem Board einen regulären Merge ableiten. Im Replay stehen nominell gebundene Basiskopien aus öffentlichen Boards direkt auf der Shopkarte. Die Karten-Stack-Liste schlüsselt den Wert nach eigenem Bestand und anderen sichtbaren Haltern auf. Live bleibt die Anzeige auf eigenen Bestand und eigene Angebote begrenzt.

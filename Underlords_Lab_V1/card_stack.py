@@ -16,8 +16,19 @@ POOL_MAX_AGE_SECONDS = 15
 class ShopCard:
     unit_id: int
     gold_cost: int | None
-    combine_two: bool
-    combine_three: bool
+    combine_two: bool | None
+    combine_three: bool | None
+
+    def merge(self, ranks, allow_model):
+        if self.combine_three:
+            return {"rank": 3, "source": "gsi"}
+        if self.combine_two:
+            return {"rank": 2, "source": "gsi"}
+        if not allow_model or self.combine_two is not None or self.combine_three is not None:
+            return None
+        if ranks[1] == 1 and ranks[2] <= 1:
+            return {"rank": 3 if ranks[2] == 1 else 2, "source": "knockout_model"}
+        return None
 
 
 @dataclass(frozen=True)
@@ -42,11 +53,16 @@ class ShopObservation:
         ):
             slots = tuple(
                 ShopCard(unit["unit_id"], unit.get("gold_cost"),
-                         bool(unit.get("will_combine_two_stars")), bool(unit.get("will_combine_three_stars")))
+                         optional_flag(unit.get("will_combine_two_stars")),
+                         optional_flag(unit.get("will_combine_three_stars")))
                 if unit["unit_id"] > 0 else None for unit in units
             )
         return cls(state["sequence_number"], received_at, generation, state.get("shop_locked"),
                    state.get("reroll_cost"), slots)
+
+
+def optional_flag(value):
+    return value if isinstance(value, bool) else None
 
 
 @dataclass(frozen=True)
@@ -110,9 +126,14 @@ class StackEntry:
     observed_generations_since_seen: int | None
     own_units: int | None
     own_top_rank: int | None
+    own_ranks: dict[int, int] | None
+    own_nominal_copies: int | None
     own_shop_slots: int | None
     pool_capacity: int | None
     scenario_held: int | None
+    scenario_held_own: int | None
+    scenario_held_other: int | None
+    scenario_other_holders: int | None
     scenario_remaining: int | None
     paid_copies_lower_bound: int | None
     pool_copies_upper_bound: int | None
@@ -207,13 +228,14 @@ class CardStackStore:
                 if previous is None or event.sequence < previous.sequence:
                     self.purchases[key] = event
 
-    def dto(self, public=None, pool=None, *, unavailable=False):
+    def dto(self, public=None, pool=None, *, unavailable=False, knockout=False):
         shop = None if unavailable else self.shop
         shown = shop is not None and shop.slots is not None
         shop_counts = Counter(card.unit_id for card in shop.slots if card) if shown else Counter()
         holdings_known = public is not None and isinstance(public.get("units"), list)
         owned = Counter()
         top_ranks = {}
+        own_ranks = defaultdict(Counter)
         own_paid = Counter()
         holdings_sequence = public.get("sequence_number") if holdings_known else None
         holdings_in_sync = bool(shown and holdings_sequence == shop.sequence)
@@ -227,6 +249,7 @@ class CardStackStore:
                 rank = unit.get("rank")
                 if type(rank) is int and rank in KNOCKOUT_COPIES:
                     top_ranks[ident] = max(top_ranks.get(ident, 0), rank)
+                    own_ranks[ident][rank] += 1
                 if can_bound_own:
                     own_paid[ident] += paid_copy_floor(unit, self.heroes[ident])
         observed = sorted(gen for gen, count in self.generations.items() if count > 0)
@@ -256,6 +279,8 @@ class CardStackStore:
                 else:
                     status = "partial"
             paid = pool.paid_at_sequence[ident] if pool is not None else own_paid[ident]
+            ranks = own_ranks.get(ident, {})
+            nominal = sum(KNOCKOUT_COPIES[rank] * count for rank, count in ranks.items()) if knockout and holdings_known else None
             upper_bound = None
             if paid > 0 and capacity is not None:
                 upper_bound = capacity - paid
@@ -264,16 +289,26 @@ class CardStackStore:
             entries.append(StackEntry(
                 ident, hero.get("name_de") or hero.get("name_en") or f"#{ident}", tier,
                 self.appearances[ident], purchase_counts[ident], last_seen, since_seen, owned[ident] if holdings_known else None,
-                top_ranks.get(ident),
-                shop_counts[ident] if shown else None, capacity, held, remaining,
+                top_ranks.get(ident), dict(ranks) if holdings_known else None, nominal,
+                shop_counts[ident] if shown else None, capacity, held,
+                pool.own_held[ident] if held is not None else None,
+                pool.other_held[ident] if held is not None else None,
+                pool.other_holders[ident] if held is not None else None,
+                remaining,
                 paid if paid > 0 else None, upper_bound, status
             ))
-        return asdict(CardStackDTO(
+        result = asdict(CardStackDTO(
             self.match_id, shop, "observed" if shown else "unavailable",
             len(observed), gaps, self.conflicts, holdings_sequence,
             holdings_in_sync,
             pool.coverage if pool is not None else None, purchase_events, entries
         ))
+        if shown:
+            for card, dto in zip(shop.slots, result["shop"]["slots"]):
+                if card is not None:
+                    ranks = own_ranks.get(card.unit_id, Counter())
+                    dto["merge"] = card.merge(ranks, knockout and holdings_in_sync)
+        return result
 
 
 def is_hero_instance(unit, heroes):
@@ -306,8 +341,11 @@ def seconds_between(later, earlier):
 
 class ReplayPool:
     """Conditional Knockout scenario from recent public boards; excludes private shops."""
-    def __init__(self, heroes, roster_size, states, sequence, received_at):
+    def __init__(self, heroes, roster_size, states, sequence, received_at, own_slot=None):
         self.held = Counter()
+        self.own_held = Counter()
+        self.other_held = Counter()
+        self.other_holders = Counter()
         self.paid_at_sequence = Counter()
         self.coverage = {"expected": roster_size, "recent_active": 0, "eliminated": 0,
                          "missing_or_stale": roster_size, "oldest_active_age_seconds": None,
@@ -325,12 +363,19 @@ class ReplayPool:
                 continue
             ages.append(age)
             self.coverage["active_at_sequence"] += synchronized
+            observed = Counter()
             for unit in state["units"]:
                 if is_hero_instance(unit, heroes):
                     ident = unit["unit_id"]
-                    self.held[ident] += KNOCKOUT_COPIES.get(unit.get("rank"), 0)
+                    observed[ident] += KNOCKOUT_COPIES.get(unit.get("rank"), 0)
                     if synchronized:
                         self.paid_at_sequence[ident] += paid_copy_floor(unit, heroes[ident])
+            self.held.update(observed)
+            if state.get("player_slot") == own_slot:
+                self.own_held.update(observed)
+            else:
+                self.other_held.update(observed)
+                self.other_holders.update(ident for ident, count in observed.items() if count > 0)
         self.coverage["recent_active"] = len(ages)
         self.coverage["missing_or_stale"] -= len(ages) + self.coverage["eliminated"]
         self.coverage["oldest_active_age_seconds"] = max(ages, default=None)

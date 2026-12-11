@@ -87,7 +87,7 @@ class LiveState:
     def card_stack(self):
         if self.stack_public is None:
             return CardStackStore(self.catalog.heroes).dto()
-        return self.stack.dto(self.stack_public)
+        return self.stack.dto(self.stack_public, knockout=self.starter.knockout_observed)
 
     def starter_state(self):
         if self.stack_public is None:

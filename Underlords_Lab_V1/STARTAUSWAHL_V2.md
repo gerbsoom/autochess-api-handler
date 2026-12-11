@@ -30,3 +30,9 @@ Die Startauswahl kann mit dem Mitschnitt implementiert und geprüft werden. Der 
 ## Item-Ansicht
 
 Die eigene offene Item-Auswahl, die Angebotsgeschichte mit Reroll-Flag und das aus dem Board gelesene Inventar stehen in einer Ansicht. Auseinanderlaufende statische Tiers werden als Katalogvarianten angezeigt. Die Item-ID und der Verfügbarkeitsstatus stammen aus GSI.
+
+## Shopkarten, Merge und Pool
+
+Die fünf Karten zeigen Namen, beobachtete Goldkosten und einen sichtbaren Merge-Hinweis mit Zielstern und Quelle. Explizite GSI-Flags gehen vor. Sind beide Flags unbekannt, darf die Vorschau aus dem synchronen eigenen Knockout-Bestand einen regulären Merge ableiten. Ein vorhandener Dreisterner allein sperrt weitere Angebote nicht.
+
+In der eigenen Ansicht stehen physische Einheiten nach Sternstufen und im erkannten Knockout-Modus die nominellen eigenen Basiskopien. Das Replay ergänzt pro Held nominell sichtbare Basiskopien insgesamt, den eigenen Anteil und den Anteil anderer beobachteter Halter. Die Rechnung gewichtet 1/2/3 Sterne mit 1/2/4 Basiskopien. Der Restwert ist nur bei vollständiger Abdeckung als Szenario verfügbar. Eine separate Obergrenze ist auch bei Teilabdeckung möglich. Beides bleibt wegen Gratis-Startern, Spezialeffekten, unsichtbaren Angeboten und Reservierungen ein Modell. Die Live-Ansicht bezieht für den Pool nur den eigenen Bestand ein.

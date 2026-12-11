@@ -114,6 +114,10 @@ class StarterStore:
         self.private = {}
         self.team = None
 
+    @property
+    def knockout_observed(self):
+        return self.team is not None or any(options for options, _, _ in self.private.values())
+
     def observe_private(self, state, received_at):
         sequence = state["sequence_number"]
         if 0 <= sequence <= START_MAX_SEQUENCE and (

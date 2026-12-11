@@ -228,6 +228,31 @@ class CardStackTests(unittest.TestCase):
         store.observe(private(20, 1, 0, 0, 0, 1, 0), NOW)
         self.assertEqual(entry(store.dto(pool=pool), 1)["pool_status"], "conflict")
 
+    def test_merge_prefers_gsi_and_only_infers_from_synchronized_knockout_board(self):
+        hero = {"unit_id": 1, "unit_cap_cost": 1, "position": {"y": -1}}
+        board = public(20, units=[{**hero, "rank": 1}, {**hero, "rank": 2}])
+        store = CardStackStore({1: HERO})
+        shop = private(20, 1, 1, 1, 1, -1, -1)
+        shop["shop_units"][0]["will_combine_two_stars"] = True
+        shop["shop_units"][2].update(will_combine_two_stars=False, will_combine_three_stars=False)
+        store.observe(shop, NOW)
+        dto = store.dto(board, knockout=True)
+        self.assertEqual(entry(dto, 1)["own_nominal_copies"], 3)
+        self.assertEqual([card and card["merge"] for card in dto["shop"]["slots"]],
+                         [{"rank": 2, "source": "gsi"}, {"rank": 3, "source": "knockout_model"}, None, None, None])
+        self.assertIsNone(store.dto(board)["shop"]["slots"][1]["merge"])
+        self.assertIsNone(store.dto({**board, "sequence_number": 19}, knockout=True)["shop"]["slots"][1]["merge"])
+
+    def test_replay_pool_splits_nominal_copies_across_own_and_other_players(self):
+        hero = {"unit_id": 1, "unit_cap_cost": 1, "position": {"y": 2}}
+        own = public(20, units=[{**hero, "rank": 3}])
+        other = public(20, slot=2, units=[{**hero, "rank": 2}, {**hero, "rank": 1}])
+        heroes = {1: HERO}
+        pool = ReplayPool(heroes, 2, [(own, NOW), (other, NOW)], 20, NOW, own_slot=1)
+        row = entry(CardStackStore(heroes).dto(own, pool, knockout=True), 1)
+        self.assertEqual((row["scenario_held"], row["scenario_held_own"], row["scenario_held_other"],
+                          row["scenario_other_holders"], row["scenario_remaining"]), (7, 4, 3, 1, 3))
+
     def test_pool_upper_bound_uses_paid_copies_only_at_matching_sequence(self):
         hero = {"unit_id": 1, "rank": 1, "gold_value": 5, "unit_cap_cost": 1, "position": {"y": 2}}
         starter = {**hero, "gold_value": 0}

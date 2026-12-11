@@ -78,7 +78,7 @@ class Replay:
                 observed = json.loads(payload)
                 if observed.get("account_id") == self.account_id:
                     starter.observe_public(observed, received)
-            pool = self.pool(db, mid, seq, ts)
+            pool = self.pool(db, mid, seq, ts, slot)
             historical_teams = [
                 json.loads(ids) for (ids,) in db.execute("""
                     SELECT t.unit_ids FROM start_teams t JOIN matches m ON m.id=t.match_id
@@ -88,14 +88,15 @@ class Replay:
         result=snapshot(self.catalog,public,private,
                         mode="replay",revision=seq,match_id=mid,observed_at=ts,
                         note="Letzter beobachteter eigener Zustand vor Ergebniswechsel; kein Kampf-Tick-Replay.")
-        result["card_stack"] = stack.dto(public, pool, unavailable=private is None)
+        result["card_stack"] = stack.dto(public, pool, unavailable=private is None,
+                                       knockout=starter.knockout_observed)
         result["starter"] = starter.dto(closed=seq > START_MAX_SEQUENCE, historical_teams=historical_teams)
         result["item_rewards"] = rewards.dto(seq)
         result["selected_round"]=round_number
         if r:result["round_result"]={"result":r[1],"duration":r[2],"health_after":r[3],"result_seq":r[0]}
         return result
 
-    def pool(self, db, mid, sequence, received_at):
+    def pool(self, db, mid, sequence, received_at, own_slot):
         roster = json.loads(db.execute("SELECT roster_json FROM matches WHERE id=?", (mid,)).fetchone()[0])
         latest = db.execute("""SELECT s.slot, s.payload, s.received_at_utc FROM snapshots s
             JOIN (SELECT slot, max(seq) AS seq FROM snapshots
@@ -107,4 +108,4 @@ class Replay:
             state = json.loads(payload)
             if str(slot) in roster and state.get("account_id") == roster[str(slot)]:
                 states.append((state, at))
-        return ReplayPool(self.catalog.heroes, len(roster), states, sequence, received_at)
+        return ReplayPool(self.catalog.heroes, len(roster), states, sequence, received_at, own_slot=own_slot)

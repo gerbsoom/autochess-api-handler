@@ -210,12 +210,21 @@ function renderStackEntries() {
    sightings.append(el("small", "stack-detail", detail));
   }
   const own = el("td", "", value(entry.own_units));
-  if (entry.own_top_rank) own.append(el("small", "stack-detail", "★".repeat(entry.own_top_rank)));
+  if (entry.own_ranks) {
+   const ranks = Object.entries(entry.own_ranks).map(([rank, count]) => count + "× " + rank + "★");
+   if (ranks.length) own.append(el("small", "stack-detail", ranks.join(" · ")));
+  }
   const pool = el("td", "", availability);
   if (!shopStale && entry.pool_copies_upper_bound != null) {
    const detail = el("small", "stack-detail", "Modell-Obergrenze ≤ " + entry.pool_copies_upper_bound);
    detail.title = "Aus dem Verkaufswert folgen im Modell mindestens " + entry.paid_copies_lower_bound + " bezahlte Kopien im erfassten Bestand.";
    pool.append(detail);
+  }
+  if (entry.scenario_held != null) {
+   const held = el("small", "stack-detail", entry.scenario_held + " gebunden · " +
+    entry.scenario_held_own + " eigene · " + entry.scenario_held_other + " andere");
+   held.title = "Replay-Modell aus sichtbaren Boards · andere Halter " + entry.scenario_other_holders;
+   pool.append(held);
   }
   row.append(el("th", "", entry.name), sightings, own, pool);
   row.firstChild.scope = "row";
@@ -255,8 +264,26 @@ function renderCardStack(state, health, apiMs, disconnected = false) {
  $("shop").replaceChildren(...slots.map((card, index) => {
   if (!card) return el("div", "shop-slot-empty", (index + 1) + (shop?.slots ? " · Leer" : " · —"));
   const entry = byId.get(card.unit_id);
-  const n = unit({name: entry.name, tier: entry.tier, cost: card.gold_cost,
-   combine_two: card.combine_two, combine_three: card.combine_three}, true);
+  const n = unit({name: entry.name, tier: entry.tier, cost: card.gold_cost}, true);
+  const merge = card.merge ?? (card.combine_three ? {rank:3, source:"gsi"} :
+   card.combine_two ? {rank:2, source:"gsi"} : null);
+  if (merge && !newStale) {
+   const source = merge.source === "gsi" ? "GSI" : "KO-Modell";
+   const label = "Merge auf " + merge.rank + "★ · " + source;
+   n.classList.add("shop-merge");
+   n.append(el("div", "merge-badge", label));
+   n.title += " · " + label;
+  }
+  if (entry.own_nominal_copies != null) {
+   n.append(el("div", "mini", entry.own_nominal_copies + " eigene Basiskopien · Modell"));
+  }
+  if (entry.scenario_held != null) {
+   n.append(el("div", "mini", "Replay · " + entry.scenario_held + " von " + entry.pool_capacity + " sichtbar gebunden"));
+   const rest = entry.scenario_remaining != null ? "Rest im Modell " + entry.scenario_remaining
+    : entry.pool_copies_upper_bound != null ? "Modell-Obergrenze ≤ " + entry.pool_copies_upper_bound
+    : "Rest offen";
+   n.append(el("div", "mini", rest));
+  }
   n.append(el("div", "mini", entry.shop_appearances + "× im Shop gesehen"));
   n.setAttribute("aria-label", "Slot " + (index + 1) + ": " + n.title);
   return n;
