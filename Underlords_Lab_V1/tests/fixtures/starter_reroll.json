@@ -1,0 +1,42 @@
+{
+  "private_states": [
+    {
+      "sequence_number": 6,
+      "used_turbo_bucket_reroll": false,
+      "turbo_buckets": [
+        {"unit_ids": [0]},
+        {"unit_ids": [0]},
+        {"unit_ids": [0]}
+      ]
+    },
+    {
+      "sequence_number": 9,
+      "used_turbo_bucket_reroll": false,
+      "turbo_buckets": [
+        {"keywords": [3, 50], "unit_ids": [125, 97]},
+        {"keywords": [9, 13], "unit_ids": [20, 5]},
+        {"keywords": [13, 47], "unit_ids": [81, 46]}
+      ]
+    },
+    {
+      "sequence_number": 10,
+      "used_turbo_bucket_reroll": true,
+      "turbo_buckets": [
+        {"keywords": [12, 47], "unit_ids": [8, 6]},
+        {"keywords": [18, 44], "unit_ids": [14, 25]},
+        {"keywords": [3, 54], "unit_ids": [18, 24]}
+      ]
+    },
+    {"sequence_number": 11}
+  ],
+  "public_start_team": {
+    "sequence_number": 11,
+    "units": [
+      {"unit_id": 14, "rank": 1, "keywords": [34, 18, 44]},
+      {"unit_id": 30, "rank": 1, "keywords": [54, 18]},
+      {"unit_id": 25, "rank": 1, "keywords": [44, 39]},
+      {"unit_id": 36, "rank": 1, "keywords": [2, 18, 42]},
+      {"unit_id": 5, "rank": 1, "keywords": [13, 54, 18]}
+    ]
+  }
+}

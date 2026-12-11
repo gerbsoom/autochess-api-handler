@@ -91,4 +91,4 @@ python -m unittest discover -s tests -v
 
 Im Entwicklungssystem geprüft: 3 automatisierte Tests, HTTP-Replay über stdlib, 190 echte GSI-Pakete über den Capture-Service mit aktiviertem V3-SQLite-Collector (0 Fehler), Python- und JS-Syntax. Flask und ein lauffähiger Chromium waren dort nicht verfügbar; Flask-Transport und tatsächliche Browserdarstellung sind deshalb noch auf dem Ziel-PC zu prüfen.
 
-Nächste Etappe: offline Pool-Modell aus Beobachtungen, Herkunft/Unsicherheit und tatsächliche KO-Pool-Rückgaben nach verifizierter Semantik; keine erzwungene Live-Gegnerauswertung.
+Nächste Etappe sind die eigene Startauswahl mit Reroll-Historie und der Ergebnisraum der Startkombinationen. Datenbefund, Replay-Fixture und Umsetzungsschritte stehen im [V2-Plan](STARTAUSWAHL_V2.md).
